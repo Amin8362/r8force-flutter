@@ -1,5 +1,5 @@
-/// مدل‌های دادهٔ بانک سوالات — معادل app/core/models.py در نسخهٔ پایتون.
-/// بدون هیچ وابستگی به Flutter/UI.
+// مدل‌های دادهٔ بانک سوالات — معادل app/core/models.py در نسخهٔ پایتون.
+// بدون هیچ وابستگی به Flutter/UI.
 
 class McqQuestion {
   final String id;

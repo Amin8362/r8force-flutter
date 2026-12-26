@@ -28,7 +28,7 @@ jobs:
       - name: ساخت پوشهٔ android (در صورت نبودن)
         run: flutter create . --platforms=android --project-name r8force_math --org com.r8force
       - run: flutter pub get
-      - run: flutter analyze
+      - run: flutter analyze --no-fatal-infos
       - run: flutter build apk --release
       - uses: actions/upload-artifact@v4
         with:

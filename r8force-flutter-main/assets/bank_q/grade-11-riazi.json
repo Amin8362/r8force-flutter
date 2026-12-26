@@ -1,0 +1,1256 @@
+{
+  "grade": "پایه یازدهم",
+  "branch": "ریاضی‌فیزیک (حسابان ۱)",
+  "book_title": "حسابان (۱) - پایه یازدهم",
+  "generated_note": "سوالات این مجموعه به سبک آزمون‌های رایج (کانون، گاما، تیزهوش) و بر اساس سرفصل‌های استاندارد کتاب درسی، به صورت اصیل و غیرکپی تولید شده‌اند.",
+  "chapters": [
+    {
+      "chapter_number": 1,
+      "chapter_title": "جبر و معادله",
+      "mcq": [
+        {
+          "id": "g11r-c1-mcq-01",
+          "question": "حاصل ساده‌سازی عبارت (x²-9)/(x-3) برای x≠3 کدام است؟",
+          "options": [
+            "x+3",
+            "x-3",
+            "x+9",
+            "x²-3"
+          ],
+          "correct_index": 0,
+          "explanation": "با فاکتورگیری: x²-9=(x-3)(x+3). پس عبارت برابر (x-3)(x+3)/(x-3)=x+3 می‌شود.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g11r-c1-mcq-02",
+          "question": "مجموع ریشه‌های معادله x²-5x+6=0 کدام است؟",
+          "options": [
+            "5",
+            "6",
+            "-5",
+            "1"
+          ],
+          "correct_index": 0,
+          "explanation": "مجموع ریشه‌ها برابر -b/a است: -(-5)/1=5.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g11r-c1-mcq-03",
+          "question": "حاصل‌ضرب ریشه‌های معادله 2x²-7x+3=0 کدام است؟",
+          "options": [
+            "3/2",
+            "7/2",
+            "-3/2",
+            "2"
+          ],
+          "correct_index": 0,
+          "explanation": "حاصل‌ضرب ریشه‌ها برابر c/a است: 3/2.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g11r-c1-mcq-04",
+          "question": "مجموعه جواب نامعادله x²-4x+3<0 کدام است؟",
+          "options": [
+            "(1,3)",
+            "(-∞,1)∪(3,∞)",
+            "[1,3]",
+            "(-3,-1)"
+          ],
+          "correct_index": 0,
+          "explanation": "ریشه‌ها x=1 و x=3 هستند. چون سهمی رو به بالاست، عبارت بین ریشه‌ها منفی است: (1,3).",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g11r-c1-mcq-05",
+          "question": "مجموعه جواب معادله |2x-1|=5 کدام است؟",
+          "options": [
+            "{-2,3}",
+            "{2,3}",
+            "{-3,2}",
+            "{3}"
+          ],
+          "correct_index": 0,
+          "explanation": "2x-1=5 → x=3 یا 2x-1=-5 → x=-2.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g11r-c1-mcq-06",
+          "question": "دامنه عبارت گویای (x+2)/(x²-9) کدام است؟",
+          "options": [
+            "ℝ-{3,-3}",
+            "ℝ-{3}",
+            "ℝ-{-3}",
+            "ℝ"
+          ],
+          "correct_index": 0,
+          "explanation": "باید x²-9≠0 یعنی x≠3 و x≠-3.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g11r-c1-mcq-07",
+          "question": "اگر x²+y²=25 و x+y=7 باشد، مقدار xy کدام است؟",
+          "options": [
+            "12",
+            "24",
+            "6",
+            "-12"
+          ],
+          "correct_index": 0,
+          "explanation": "(x+y)²=x²+2xy+y² → 49=25+2xy → xy=12.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "g11r-c1-mcq-08",
+          "question": "مجموعه جواب معادله x⁴-5x²+4=0 در ℝ کدام است؟",
+          "options": [
+            "{-2,-1,1,2}",
+            "{-2,2}",
+            "{-1,1}",
+            "{-4,-1,1,4}"
+          ],
+          "correct_index": 0,
+          "explanation": "با قرار دادن t=x²: t²-5t+4=0 → t=1,4 → x=±1,±2.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "g11r-c1-mcq-09",
+          "question": "کدام مقدار x در معادله (x-1)/(x+2)=2 صدق می‌کند؟",
+          "options": [
+            "-5",
+            "5",
+            "-1",
+            "3"
+          ],
+          "correct_index": 0,
+          "explanation": "x-1=2(x+2) → x-1=2x+4 → -x=5 → x=-5.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g11r-c1-mcq-10",
+          "question": "اگر ریشه‌های معادله x²-mx+6=0 برابر 2 و 3 باشند، مقدار m کدام است؟",
+          "options": [
+            "5",
+            "6",
+            "-5",
+            "1"
+          ],
+          "correct_index": 0,
+          "explanation": "مجموع ریشه‌ها m است: m=2+3=5 (حاصل‌ضرب هم 6 را تأیید می‌کند).",
+          "difficulty": "hard"
+        }
+      ],
+      "problems": [
+        {
+          "id": "g11r-c1-prob-01",
+          "question": "معادله 3x²-12x=0 را حل کنید.",
+          "solution": "3x(x-4)=0 → x=0 یا x-4=0 → x=4.",
+          "final_answer": "x=0 یا x=4",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g11r-c1-prob-02",
+          "question": "نامعادله 2x-5≤3x+1 را حل کنید.",
+          "solution": "2x-5≤3x+1 → 2x-3x≤1+5 → -x≤6 → x≥-6.",
+          "final_answer": "x≥-6",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g11r-c1-prob-03",
+          "question": "معادله x²-2x-15=0 را با فاکتورگیری حل کنید.",
+          "solution": "باید دو عدد پیدا کنیم که مجموعشان -2 و حاصل‌ضربشان -15 باشد: -5 و 3. پس (x-5)(x+3)=0.",
+          "final_answer": "x=5 یا x=-3",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g11r-c1-prob-04",
+          "question": "معادله 2/(x-1) + 3/(x+1) = 1 را حل کنید (x≠±1).",
+          "solution": "طرفین را در (x-1)(x+1) ضرب می‌کنیم:\n2(x+1)+3(x-1)=(x-1)(x+1)\n2x+2+3x-3=x²-1\n5x-1=x²-1\nx²-5x=0\nx(x-5)=0 → x=0 یا x=5 (هر دو با دامنه سازگارند).",
+          "final_answer": "x=0 یا x=5",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g11r-c1-prob-05",
+          "question": "معادله |x-3|=2x+1 را حل کنید.",
+          "solution": "حالت x≥3: x-3=2x+1 → x=-4 که با شرط x≥3 ناسازگار است و رد می‌شود.\nحالت x<3: -(x-3)=2x+1 → -x+3=2x+1 → 2=3x → x=2/3 که با x<3 سازگار است و چون 2x+1=7/3>0 معتبر است.",
+          "final_answer": "x=2/3",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g11r-c1-prob-06",
+          "question": "نامعادله (x-2)(x+4)>0 را حل کنید.",
+          "solution": "ریشه‌ها x=2 و x=-4 هستند. چون ضریب x² مثبت است، عبارت بیرون ریشه‌ها مثبت است.",
+          "final_answer": "x<-4 یا x>2",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g11r-c1-prob-07",
+          "question": "معادله x³-6x²+11x-6=0 را حل کنید.",
+          "solution": "با آزمایش x=1: 1-6+11-6=0، پس x=1 یک ریشه است.\nتقسیم چندجمله‌ای: x³-6x²+11x-6=(x-1)(x²-5x+6)=(x-1)(x-2)(x-3).",
+          "final_answer": "x=1، x=2، x=3",
+          "difficulty": "hard"
+        },
+        {
+          "id": "g11r-c1-prob-08",
+          "question": "دستگاه x+y=10 و xy=21 را حل کنید.",
+          "solution": "x و y ریشه‌های معادله t²-10t+21=0 هستند: (t-3)(t-7)=0 → t=3 یا t=7.",
+          "final_answer": "{x,y}={3,7}",
+          "difficulty": "hard"
+        },
+        {
+          "id": "g11r-c1-prob-09",
+          "question": "نامعادله (x-1)/(x+3)≥0 را حل کنید.",
+          "solution": "نقاط بحرانی x=1 (صفر صورت) و x=-3 (صفر مخرج، خارج از دامنه).\nبرای x<-3: علامت مثبت. برای -3<x<1: علامت منفی. برای x>1: علامت مثبت.\nپس جواب: x<-3 یا x≥1 (نقطه x=1 چون صورت صفر می‌شود مجاز است).",
+          "final_answer": "x∈(-∞,-3)∪[1,∞)",
+          "difficulty": "hard"
+        },
+        {
+          "id": "g11r-c1-prob-10",
+          "question": "اگر a و b ریشه‌های معادله x²-3x-5=0 باشند، مقدار a²+b² را بیابید.",
+          "solution": "a+b=3 و ab=-5.\na²+b²=(a+b)²-2ab=9-2(-5)=9+10=19.",
+          "final_answer": "19",
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "chapter_number": 2,
+      "chapter_title": "توابع",
+      "mcq": [
+        {
+          "id": "g11r-c2-mcq-01",
+          "question": "اگر f(x)=2x+3 و g(x)=x-1 باشد، (f∘g)(x) کدام است؟",
+          "options": [
+            "2x+1",
+            "2x+3",
+            "2x-1",
+            "x+2"
+          ],
+          "correct_index": 0,
+          "explanation": "f(g(x))=2(x-1)+3=2x-2+3=2x+1.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g11r-c2-mcq-02",
+          "question": "اگر f(x)=2x+3 باشد، f⁻¹(x) کدام است؟",
+          "options": [
+            "(x-3)/2",
+            "(x+3)/2",
+            "2x-3",
+            "(x-2)/3"
+          ],
+          "correct_index": 0,
+          "explanation": "y=2x+3 → x=(y-3)/2، پس f⁻¹(x)=(x-3)/2.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g11r-c2-mcq-03",
+          "question": "دامنه تابع f(x)=1/√(x-2) کدام است؟",
+          "options": [
+            "(2,∞)",
+            "[2,∞)",
+            "(-∞,2)",
+            "ℝ-{2}"
+          ],
+          "correct_index": 0,
+          "explanation": "باید x-2>0 (هم به دلیل رادیکال و هم مخرج ناصفر)، یعنی x>2.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g11r-c2-mcq-04",
+          "question": "اگر f(x)=x² و g(x)=x+1، مقدار (g∘f)(2) کدام است؟",
+          "options": [
+            "5",
+            "9",
+            "4",
+            "6"
+          ],
+          "correct_index": 0,
+          "explanation": "f(2)=4، سپس g(4)=5.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g11r-c2-mcq-05",
+          "question": "کدام‌یک از توابع زیر زوج است؟",
+          "options": [
+            "x²",
+            "x³",
+            "x+1",
+            "2x"
+          ],
+          "correct_index": 0,
+          "explanation": "f(-x)=(-x)²=x²=f(x)، پس زوج است.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g11r-c2-mcq-06",
+          "question": "اگر f(x)=3x-2 باشد، مقدار (f∘f)(1) کدام است؟",
+          "options": [
+            "1",
+            "4",
+            "-2",
+            "7"
+          ],
+          "correct_index": 0,
+          "explanation": "f(1)=3-2=1، سپس f(f(1))=f(1)=1.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g11r-c2-mcq-07",
+          "question": "اگر f(x)=(x+1)/(x-1) باشد، f⁻¹(x) کدام است؟",
+          "options": [
+            "(x+1)/(x-1)",
+            "(x-1)/(x+1)",
+            "(1-x)/(1+x)",
+            "-(x+1)/(x-1)"
+          ],
+          "correct_index": 0,
+          "explanation": "با حل y(x-1)=x+1 برای x برحسب y به x=(y+1)/(y-1) می‌رسیم که همان شکل اصلی تابع است (خودوارون).",
+          "difficulty": "hard"
+        },
+        {
+          "id": "g11r-c2-mcq-08",
+          "question": "برد تابع f(x)=x²-4x+7 کدام است؟",
+          "options": [
+            "[3,∞)",
+            "(-∞,3]",
+            "ℝ",
+            "[4,∞)"
+          ],
+          "correct_index": 0,
+          "explanation": "رأس سهمی در x=2 و f(2)=4-8+7=3 است و چون رو به بالاست، کمترین مقدار 3 است.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "g11r-c2-mcq-09",
+          "question": "اگر f(x)=√(x+3) و g(x)=x²-3، مقدار (f∘g)(0) کدام است؟",
+          "options": [
+            "0",
+            "3",
+            "-3",
+            "تعریف‌نشده"
+          ],
+          "correct_index": 0,
+          "explanation": "g(0)=-3، سپس f(-3)=√0=0.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g11r-c2-mcq-10",
+          "question": "کدام گزینه درباره تابع f(x)=x³-x درست است؟",
+          "options": [
+            "فرد است",
+            "زوج است",
+            "نه زوج و نه فرد",
+            "ثابت است"
+          ],
+          "correct_index": 0,
+          "explanation": "f(-x)=-x³+x=-(x³-x)=-f(x)، پس تابع فرد است.",
+          "difficulty": "hard"
+        }
+      ],
+      "problems": [
+        {
+          "id": "g11r-c2-prob-01",
+          "question": "اگر f(x)=x²-3x و g(x)=2x+1 باشد، (f∘g)(x) را بیابید.",
+          "solution": "f(g(x))=f(2x+1)=(2x+1)²-3(2x+1)=4x²+4x+1-6x-3=4x²-2x-2.",
+          "final_answer": "(f∘g)(x)=4x²-2x-2",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g11r-c2-prob-02",
+          "question": "اگر f(x)=5x-4 باشد، وارون آن را بیابید و درستی f(f⁻¹(x))=x را بررسی کنید.",
+          "solution": "y=5x-4 → x=(y+4)/5، پس f⁻¹(x)=(x+4)/5.\nبررسی: f(f⁻¹(x))=5·(x+4)/5-4=x+4-4=x. ✓",
+          "final_answer": "f⁻¹(x)=(x+4)/5",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g11r-c2-prob-03",
+          "question": "دامنه تابع f(x)=√(x-1)/(x-4) را بیابید.",
+          "solution": "برای رادیکال باید x-1≥0 یعنی x≥1، و برای مخرج باید x≠4.",
+          "final_answer": "دامنه: [1,4)∪(4,∞)",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g11r-c2-prob-04",
+          "question": "اگر (f∘g)(x)=4x²+4x+2 و g(x)=2x+1 باشد، f(x) را بیابید.",
+          "solution": "فرض کنیم u=2x+1، پس x=(u-1)/2.\n4x²+4x+2=4((u-1)/2)²+4(u-1)/2+2=(u-1)²+2(u-1)+2=u²-2u+1+2u-2+2=u²+1.\nپس f(x)=x²+1. بررسی: f(g(x))=(2x+1)²+1=4x²+4x+2. ✓",
+          "final_answer": "f(x)=x²+1",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g11r-c2-prob-05",
+          "question": "نشان دهید تابع f(x)=x/(x²+1) فرد است.",
+          "solution": "f(-x)=(-x)/((-x)²+1)=-x/(x²+1)=-f(x). پس تابع فرد است.",
+          "final_answer": "فرد است (f(-x)=-f(x))",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g11r-c2-prob-06",
+          "question": "اگر f(x)=(2x-1)/(x+3) باشد (x≠-3)، وارون تابع و دامنه آن را بیابید.",
+          "solution": "y=(2x-1)/(x+3) → y(x+3)=2x-1 → yx+3y=2x-1 → x(y-2)=-1-3y → x=(3y+1)/(2-y).\nپس f⁻¹(x)=(3x+1)/(2-x) با دامنه x≠2.",
+          "final_answer": "f⁻¹(x)=(3x+1)/(2-x)، دامنه: x≠2",
+          "difficulty": "hard"
+        },
+        {
+          "id": "g11r-c2-prob-07",
+          "question": "اگر f(x+1)=x²+3x+5 باشد، f(x) را بیابید.",
+          "solution": "فرض t=x+1 → x=t-1.\nf(t)=(t-1)²+3(t-1)+5=t²-2t+1+3t-3+5=t²+t+3.\nپس f(x)=x²+x+3.",
+          "final_answer": "f(x)=x²+x+3",
+          "difficulty": "hard"
+        },
+        {
+          "id": "g11r-c2-prob-08",
+          "question": "تابع f(x)=x²-6x+5 را به‌صورت ترکیب دو تابع g(x)=x-3 و h(x)=x²-4 بنویسید به‌طوری‌که f(x)=(h∘g)(x).",
+          "solution": "h(g(x))=h(x-3)=(x-3)²-4=x²-6x+9-4=x²-6x+5=f(x). پس f=h∘g.",
+          "final_answer": "f(x)=(h∘g)(x) با g(x)=x-3 و h(x)=x²-4",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g11r-c2-prob-09",
+          "question": "برای تابع f(x)=x²-4x+3 روی بازه [0,4]، بیشینه و کمینه مقدار تابع را بیابید.",
+          "solution": "رأس سهمی در x=2 است و چون در بازه قرار دارد: f(2)=4-8+3=-1 (کمینه).\nدو سر بازه: f(0)=3 و f(4)=16-16+3=3 (بیشینه).",
+          "final_answer": "کمینه=-1 در x=2، بیشینه=3 در x=0 و x=4",
+          "difficulty": "hard"
+        },
+        {
+          "id": "g11r-c2-prob-10",
+          "question": "اگر f(x)=(x-2)² با دامنه x≥2 باشد (یک‌به‌یک)، وارون آن را بیابید.",
+          "solution": "y=(x-2)² و چون x≥2 داریم x-2≥0، پس x-2=√y → x=2+√y.\nپس f⁻¹(x)=2+√x با دامنه x≥0.",
+          "final_answer": "f⁻¹(x)=2+√x، دامنه: x≥0",
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "chapter_number": 3,
+      "chapter_title": "تابع نمایی و لگاریتمی",
+      "mcq": [
+        {
+          "id": "g11r-c3-mcq-01",
+          "question": "مقدار log₂8 کدام است؟",
+          "options": [
+            "3",
+            "4",
+            "2",
+            "8"
+          ],
+          "correct_index": 0,
+          "explanation": "چون 2³=8، پس log₂8=3.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g11r-c3-mcq-02",
+          "question": "مقدار log₃(1/9) کدام است؟",
+          "options": [
+            "-2",
+            "2",
+            "-3",
+            "1/3"
+          ],
+          "correct_index": 0,
+          "explanation": "چون 3⁻²=1/9، پس log₃(1/9)=-2.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g11r-c3-mcq-03",
+          "question": "اگر log x=2 (پایه 10) باشد، مقدار x کدام است؟",
+          "options": [
+            "100",
+            "20",
+            "1000",
+            "10"
+          ],
+          "correct_index": 0,
+          "explanation": "10²=100، پس x=100.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g11r-c3-mcq-04",
+          "question": "حاصل log₂12-log₂3 کدام است؟",
+          "options": [
+            "2",
+            "4",
+            "log₂9",
+            "9"
+          ],
+          "correct_index": 0,
+          "explanation": "log₂12-log₂3=log₂(12/3)=log₂4=2.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g11r-c3-mcq-05",
+          "question": "معادله 2^x=32 را حل کنید؛ x کدام است؟",
+          "options": [
+            "5",
+            "4",
+            "6",
+            "16"
+          ],
+          "correct_index": 0,
+          "explanation": "2⁵=32، پس x=5.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g11r-c3-mcq-06",
+          "question": "مقدار log₅25+log₅(1/5) کدام است؟",
+          "options": [
+            "1",
+            "2",
+            "-1",
+            "3"
+          ],
+          "correct_index": 0,
+          "explanation": "log₅25=2 و log₅(1/5)=-1، مجموع=1.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g11r-c3-mcq-07",
+          "question": "معادله log₂(x-1)=3 را حل کنید.",
+          "options": [
+            "x=9",
+            "x=7",
+            "x=8",
+            "x=10"
+          ],
+          "correct_index": 0,
+          "explanation": "2³=8=x-1 → x=9. بررسی دامنه: x-1=8>0 معتبر است.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "g11r-c3-mcq-08",
+          "question": "اگر log₂3=a باشد، log₂12 برحسب a کدام است؟",
+          "options": [
+            "2+a",
+            "a+3",
+            "2a",
+            "4a"
+          ],
+          "correct_index": 0,
+          "explanation": "12=4×3=2²×3، پس log₂12=2+log₂3=2+a.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "g11r-c3-mcq-09",
+          "question": "دامنه تابع f(x)=log(x-3) کدام است؟",
+          "options": [
+            "(3,∞)",
+            "[3,∞)",
+            "ℝ-{3}",
+            "(-∞,3)"
+          ],
+          "correct_index": 0,
+          "explanation": "باید x-3>0 یعنی x>3.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g11r-c3-mcq-10",
+          "question": "معادله 3^(2x)=81 چند جواب دارد و برابر چیست؟",
+          "options": [
+            "x=2 (یک جواب)",
+            "x=4",
+            "x=±2",
+            "بدون جواب"
+          ],
+          "correct_index": 0,
+          "explanation": "81=3⁴، پس 2x=4 → x=2.",
+          "difficulty": "hard"
+        }
+      ],
+      "problems": [
+        {
+          "id": "g11r-c3-prob-01",
+          "question": "مقدار log₄64 را حساب کنید.",
+          "solution": "باید توانی از 4 پیدا کنیم که برابر 64 شود: 4³=64.",
+          "final_answer": "3",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g11r-c3-prob-02",
+          "question": "معادله 5^x=125 را حل کنید.",
+          "solution": "125=5³، پس x=3.",
+          "final_answer": "x=3",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g11r-c3-prob-03",
+          "question": "معادله log₃(x+2)=2 را حل کنید و دامنه را بررسی کنید.",
+          "solution": "3²=x+2 → 9=x+2 → x=7. بررسی دامنه: x+2=9>0، معتبر است.",
+          "final_answer": "x=7",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g11r-c3-prob-04",
+          "question": "حاصل عبارت log₂5+log₂(8/5) را ساده کنید.",
+          "solution": "log₂5+log₂(8/5)=log₂(5×8/5)=log₂8=3.",
+          "final_answer": "3",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g11r-c3-prob-05",
+          "question": "معادله 2^(x+1)=4^(x-1) را حل کنید.",
+          "solution": "4^(x-1)=(2²)^(x-1)=2^(2x-2).\nپس x+1=2x-2 → 3=x → x=3.\nبررسی: 2⁴=16 و 4²=16. ✓",
+          "final_answer": "x=3",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g11r-c3-prob-06",
+          "question": "معادله log(x)+log(x-3)=1 را حل کنید (پایه 10).",
+          "solution": "log(x(x-3))=1 → x(x-3)=10 → x²-3x-10=0 → (x-5)(x+2)=0 → x=5 یا x=-2.\nدامنه نیاز دارد x>0 و x-3>0، یعنی x>3. پس x=-2 رد می‌شود و تنها x=5 معتبر است.",
+          "final_answer": "x=5",
+          "difficulty": "hard"
+        },
+        {
+          "id": "g11r-c3-prob-07",
+          "question": "نشان دهید log_a b × log_b a=1 (برای a,b>0 و ≠1) و با مثال a=2,b=8 درستی آن را بررسی کنید.",
+          "solution": "log_a b × log_b a=(ln b/ln a)×(ln a/ln b)=1.\nمثال: log₂8=3 و log₈2=1/3. حاصل‌ضرب: 3×(1/3)=1. ✓",
+          "final_answer": "همواره برابر 1 است",
+          "difficulty": "hard"
+        },
+        {
+          "id": "g11r-c3-prob-08",
+          "question": "معادله 9^x-4·3^x-45=0 را حل کنید (راهنمایی: 9^x=(3^x)²).",
+          "solution": "فرض t=3^x (t>0): t²-4t-45=0 → (t-9)(t+5)=0 → t=9 یا t=-5 (رد چون t باید مثبت باشد).\nt=9=3² پس 3^x=3² → x=2.",
+          "final_answer": "x=2",
+          "difficulty": "hard"
+        },
+        {
+          "id": "g11r-c3-prob-09",
+          "question": "اگر log₂x=a و log₂y=b باشد، log₂(8x²/y) را برحسب a و b بیابید.",
+          "solution": "log₂(8x²/y)=log₂8+log₂x²-log₂y=3+2log₂x-log₂y=3+2a-b.",
+          "final_answer": "3+2a-b",
+          "difficulty": "hard"
+        },
+        {
+          "id": "g11r-c3-prob-10",
+          "question": "برای تابع f(x)=2^x، خط مجانب افقی، برد تابع، و مقادیر f(0) و f(-2) را بیابید.",
+          "solution": "چون 2^x برای x→-∞ به صفر میل می‌کند ولی هرگز صفر نمی‌شود، خط مجانب افقی y=0 است.\nبرد تابع: (0,∞).\nf(0)=2⁰=1.\nf(-2)=2⁻²=1/4.",
+          "final_answer": "مجانب: y=0، برد: (0,∞)، f(0)=1، f(-2)=1/4",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "chapter_number": 4,
+      "chapter_title": "مثلثات",
+      "mcq": [
+        {
+          "id": "g11r-c4-mcq-01",
+          "question": "مقدار sin(π/6)+cos(π/3) کدام است؟",
+          "options": [
+            "1",
+            "1/2",
+            "0",
+            "√3"
+          ],
+          "correct_index": 0,
+          "explanation": "sin(π/6)=1/2 و cos(π/3)=1/2، مجموع=1.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g11r-c4-mcq-02",
+          "question": "مقدار tan(π/4) کدام است؟",
+          "options": [
+            "1",
+            "0",
+            "√3",
+            "1/√3"
+          ],
+          "correct_index": 0,
+          "explanation": "tan(π/4)=sin(π/4)/cos(π/4)=1.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g11r-c4-mcq-03",
+          "question": "فرمول sin(2x) برحسب sinx و cosx کدام است؟",
+          "options": [
+            "2sinx·cosx",
+            "sin²x-cos²x",
+            "2cosx",
+            "sinx+cosx"
+          ],
+          "correct_index": 0,
+          "explanation": "بر اساس فرمول زاویه مضاعف: sin2x=2sinx·cosx.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g11r-c4-mcq-04",
+          "question": "اگر sinx=3/5 و x در ربع اول باشد، cosx کدام است؟",
+          "options": [
+            "4/5",
+            "3/4",
+            "5/4",
+            "-4/5"
+          ],
+          "correct_index": 0,
+          "explanation": "با مثلث قائم‌الزاویه 3-4-5، چون x در ربع اول است، cosx مثبت و برابر 4/5 است.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g11r-c4-mcq-05",
+          "question": "مقدار cos(π/3-π/6) کدام است؟",
+          "options": [
+            "√3/2",
+            "1/2",
+            "1",
+            "0"
+          ],
+          "correct_index": 0,
+          "explanation": "π/3-π/6=π/6، و cos(π/6)=√3/2.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g11r-c4-mcq-06",
+          "question": "کدام عبارت برابر 1-2sin²x است؟",
+          "options": [
+            "cos2x",
+            "sin2x",
+            "1-cos²x",
+            "2sinx·cosx"
+          ],
+          "correct_index": 0,
+          "explanation": "فرمول زاویه مضاعف: cos2x=1-2sin²x.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g11r-c4-mcq-07",
+          "question": "معادله sinx=1/2 در بازه [0,2π) چند جواب دارد؟",
+          "options": [
+            "2",
+            "1",
+            "3",
+            "4"
+          ],
+          "correct_index": 0,
+          "explanation": "جواب‌ها x=π/6 و x=5π/6 هستند، یعنی 2 جواب.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "g11r-c4-mcq-08",
+          "question": "مقدار sin75° کدام است؟",
+          "options": [
+            "(√6+√2)/4",
+            "(√6-√2)/4",
+            "√2/2",
+            "(√3+1)/2"
+          ],
+          "correct_index": 0,
+          "explanation": "sin75°=sin(45°+30°)=sin45°cos30°+cos45°sin30°=(√2/2)(√3/2)+(√2/2)(1/2)=(√6+√2)/4.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "g11r-c4-mcq-09",
+          "question": "مقدار دقیق tan(π/3) کدام است؟",
+          "options": [
+            "√3",
+            "1/√3",
+            "1",
+            "√3/2"
+          ],
+          "correct_index": 0,
+          "explanation": "tan(π/3)=sin(π/3)/cos(π/3)=(√3/2)/(1/2)=√3.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g11r-c4-mcq-10",
+          "question": "اگر cos2x=1/2 باشد، یکی از مقادیر ممکن x در بازه [0,π] کدام است؟",
+          "options": [
+            "π/6",
+            "π/3",
+            "π/4",
+            "π/2"
+          ],
+          "correct_index": 0,
+          "explanation": "2x=π/3 یکی از جواب‌هاست، پس x=π/6.",
+          "difficulty": "hard"
+        }
+      ],
+      "problems": [
+        {
+          "id": "g11r-c4-prob-01",
+          "question": "مقدار sin(π/3)·cos(π/6)+cos(π/3)·sin(π/6) را محاسبه کنید.",
+          "solution": "این عبارت طبق فرمول مجموع زوایا برابر sin(π/3+π/6)=sin(π/2) است که برابر 1 است.",
+          "final_answer": "1",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g11r-c4-prob-02",
+          "question": "معادله 2sinx-1=0 را در بازه [0,2π) حل کنید.",
+          "solution": "2sinx=1 → sinx=1/2 → x=π/6 یا x=5π/6.",
+          "final_answer": "x=π/6 یا x=5π/6",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g11r-c4-prob-03",
+          "question": "مقدار cos(π/4)·cos(π/4)-sin(π/4)·sin(π/4) را محاسبه کنید.",
+          "solution": "طبق فرمول تفاضل: این عبارت برابر cos(π/4+π/4)=cos(π/2)=0 است.",
+          "final_answer": "0",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g11r-c4-prob-04",
+          "question": "اگر tanx=3/4 و x در ربع اول باشد، sinx و cosx را بیابید.",
+          "solution": "با مثلث قائم‌الزاویه با اضلاع 3، 4 و وتر 5 (چون 3²+4²=5²): sinx=3/5 و cosx=4/5.",
+          "final_answer": "sinx=3/5، cosx=4/5",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g11r-c4-prob-05",
+          "question": "معادله cos2x=cosx را در بازه [0,2π) حل کنید.",
+          "solution": "با جایگذاری cos2x=2cos²x-1: 2cos²x-1=cosx → 2cos²x-cosx-1=0.\nفرض c=cosx: (2c+1)(c-1)=0 → c=-1/2 یا c=1.\nc=1 → x=0. c=-1/2 → x=2π/3 یا x=4π/3.",
+          "final_answer": "x=0، x=2π/3، x=4π/3",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g11r-c4-prob-06",
+          "question": "معادله sin2x=sinx را در بازه [0,2π) حل کنید.",
+          "solution": "2sinx·cosx-sinx=0 → sinx(2cosx-1)=0.\nsinx=0 → x=0 یا x=π.\ncosx=1/2 → x=π/3 یا x=5π/3.",
+          "final_answer": "x=0، π/3، π، 5π/3",
+          "difficulty": "hard"
+        },
+        {
+          "id": "g11r-c4-prob-07",
+          "question": "با استفاده از فرمول تفاضل، مقدار cos15° را محاسبه کنید.",
+          "solution": "cos15°=cos(45°-30°)=cos45°cos30°+sin45°sin30°=(√2/2)(√3/2)+(√2/2)(1/2)=(√6+√2)/4.",
+          "final_answer": "(√6+√2)/4",
+          "difficulty": "hard"
+        },
+        {
+          "id": "g11r-c4-prob-08",
+          "question": "نشان دهید عبارت (1-cos2x)/sin2x برابر است با tanx.",
+          "solution": "1-cos2x=2sin²x و sin2x=2sinx·cosx.\nپس نسبت برابر 2sin²x/(2sinx·cosx)=sinx/cosx=tanx است.",
+          "final_answer": "برابری برقرار است (=tanx)",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g11r-c4-prob-09",
+          "question": "معادله 2cos²x-3cosx+1=0 را در بازه [0,2π) حل کنید.",
+          "solution": "فرض c=cosx: 2c²-3c+1=0 → (2c-1)(c-1)=0 → c=1/2 یا c=1.\nc=1 → x=0. c=1/2 → x=π/3 یا x=5π/3.",
+          "final_answer": "x=0، π/3، 5π/3",
+          "difficulty": "hard"
+        },
+        {
+          "id": "g11r-c4-prob-10",
+          "question": "اگر sinα=1/3 (α در ربع اول) باشد، مقدار sin2α و cos2α را بیابید.",
+          "solution": "cosα=√(1-1/9)=√(8/9)=2√2/3 (مثبت چون α در ربع اول است).\nsin2α=2sinα·cosα=2×(1/3)×(2√2/3)=4√2/9.\ncos2α=1-2sin²α=1-2/9=7/9.",
+          "final_answer": "sin2α=4√2/9، cos2α=7/9",
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "chapter_number": 5,
+      "chapter_title": "حد و پیوستگی",
+      "mcq": [
+        {
+          "id": "g11r-c5-mcq-01",
+          "question": "حاصل lim(x→2) (x²-4) کدام است؟",
+          "options": [
+            "0",
+            "4",
+            "-4",
+            "2"
+          ],
+          "correct_index": 0,
+          "explanation": "با جایگذاری مستقیم: 2²-4=0.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g11r-c5-mcq-02",
+          "question": "حاصل lim(x→3) (2x+1) کدام است؟",
+          "options": [
+            "7",
+            "6",
+            "3",
+            "1"
+          ],
+          "correct_index": 0,
+          "explanation": "با جایگذاری مستقیم: 2(3)+1=7.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g11r-c5-mcq-03",
+          "question": "حاصل lim(x→2) (x²-4)/(x-2) کدام است؟",
+          "options": [
+            "4",
+            "0",
+            "2",
+            "تعریف‌نشده"
+          ],
+          "correct_index": 0,
+          "explanation": "با فاکتورگیری: (x-2)(x+2)/(x-2)=x+2، در x=2 برابر 4 است.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g11r-c5-mcq-04",
+          "question": "حاصل lim(x→∞) (3x²+1)/(x²+5) کدام است؟",
+          "options": [
+            "3",
+            "1",
+            "0",
+            "∞"
+          ],
+          "correct_index": 0,
+          "explanation": "نسبت ضرایب جمله با بالاترین درجه: 3/1=3.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g11r-c5-mcq-05",
+          "question": "حاصل lim(x→0) sinx/x کدام است؟",
+          "options": [
+            "1",
+            "0",
+            "∞",
+            "تعریف‌نشده"
+          ],
+          "correct_index": 0,
+          "explanation": "این یک حد مهم و پایه‌ای است و برابر 1 است.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g11r-c5-mcq-06",
+          "question": "حاصل lim(x→1) (x³-1)/(x-1) کدام است؟",
+          "options": [
+            "3",
+            "1",
+            "0",
+            "2"
+          ],
+          "correct_index": 0,
+          "explanation": "با فاکتورگیری: (x-1)(x²+x+1)/(x-1)=x²+x+1، در x=1 برابر 3 است.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g11r-c5-mcq-07",
+          "question": "حاصل lim(x→0) (1-cosx)/x² کدام است؟",
+          "options": [
+            "1/2",
+            "1",
+            "0",
+            "2"
+          ],
+          "correct_index": 0,
+          "explanation": "این یک حد مهم است و برابر 1/2 است.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "g11r-c5-mcq-08",
+          "question": "حاصل lim(x→∞) (2x³-x)/(5x³+x²) کدام است؟",
+          "options": [
+            "2/5",
+            "2",
+            "0",
+            "∞"
+          ],
+          "correct_index": 0,
+          "explanation": "نسبت ضرایب جمله با بالاترین درجه (x³): 2/5.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "g11r-c5-mcq-09",
+          "question": "تابع f(x)=(x²-1)/(x-1) در x=1 چه وضعیتی دارد؟",
+          "options": [
+            "ناپیوسته با امکان رفع (حد موجود است)",
+            "پیوسته",
+            "ناپیوسته بدون حد",
+            "نامعین مطلق"
+          ],
+          "correct_index": 0,
+          "explanation": "تابع در x=1 تعریف نشده اما حدش برابر 2 است، پس ناپیوستگی قابل رفع (نقطه‌ای) است.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g11r-c5-mcq-10",
+          "question": "حاصل lim(x→4) (√x-2)/(x-4) کدام است؟",
+          "options": [
+            "1/4",
+            "1/2",
+            "4",
+            "0"
+          ],
+          "correct_index": 0,
+          "explanation": "با ضرب در هم‌یوغ: (√x-2)(√x+2)=x-4، عبارت ساده می‌شود به 1/(√x+2) که در x=4 برابر 1/4 است.",
+          "difficulty": "hard"
+        }
+      ],
+      "problems": [
+        {
+          "id": "g11r-c5-prob-01",
+          "question": "حاصل lim(x→-1) (3x²+2x-1) را محاسبه کنید.",
+          "solution": "با جایگذاری مستقیم: 3(1)+2(-1)-1=3-2-1=0.",
+          "final_answer": "0",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g11r-c5-prob-02",
+          "question": "حاصل lim(x→5) (x²-25)/(x-5) را محاسبه کنید.",
+          "solution": "با فاکتورگیری: (x-5)(x+5)/(x-5)=x+5، در x=5 برابر 10 است.",
+          "final_answer": "10",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g11r-c5-prob-03",
+          "question": "حاصل lim(x→2) (x²-5x+6)/(x-2) را محاسبه کنید.",
+          "solution": "با فاکتورگیری: (x-2)(x-3)/(x-2)=x-3، در x=2 برابر -1 است.",
+          "final_answer": "-1",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g11r-c5-prob-04",
+          "question": "حاصل lim(x→∞) (4x²-3x+1)/(2x²+x-5) را محاسبه کنید.",
+          "solution": "هر دو صورت و مخرج را بر x² تقسیم می‌کنیم؛ حد نسبت ضرایب جمله با بالاترین توان است: 4/2=2.",
+          "final_answer": "2",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g11r-c5-prob-05",
+          "question": "حاصل lim(x→0) sin(3x)/x را محاسبه کنید.",
+          "solution": "می‌نویسیم sin(3x)/x=3·(sin3x)/(3x). چون lim(u→0) sinu/u=1، حد برابر 3×1=3 است.",
+          "final_answer": "3",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g11r-c5-prob-06",
+          "question": "حاصل lim(x→1) (x³-3x+2)/(x²-1) را محاسبه کنید.",
+          "solution": "صورت در x=1 صفر می‌شود: x³-3x+2=(x-1)²(x+2).\nمخرج: x²-1=(x-1)(x+1).\nعبارت ساده می‌شود به (x-1)(x+2)/(x+1)، که در x=1 برابر (0)(3)/2=0 است.",
+          "final_answer": "0",
+          "difficulty": "hard"
+        },
+        {
+          "id": "g11r-c5-prob-07",
+          "question": "پیوستگی تابع f(x)={x²-1 برای x≠2 ؛ 3 برای x=2} را در x=2 بررسی کنید.",
+          "solution": "lim(x→2) f(x)=2²-1=3. از طرفی f(2)=3.\nچون حد تابع با مقدار تابع برابر است، تابع در x=2 پیوسته است.",
+          "final_answer": "تابع در x=2 پیوسته است",
+          "difficulty": "hard"
+        },
+        {
+          "id": "g11r-c5-prob-08",
+          "question": "حاصل lim(x→0) (1-cos2x)/x² را محاسبه کنید (راهنمایی: 1-cos2x=2sin²x).",
+          "solution": "عبارت برابر 2sin²x/x²=2(sinx/x)² است. چون lim(x→0) sinx/x=1، حد برابر 2×1²=2 است.",
+          "final_answer": "2",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g11r-c5-prob-09",
+          "question": "مقدار a را طوری بیابید که تابع f(x)={ax+1 برای x<1 ؛ 3x-1 برای x≥1} در x=1 پیوسته باشد.",
+          "solution": "حد از چپ: a(1)+1=a+1.\nمقدار تابع و حد از راست در x=1: 3(1)-1=2.\nبرای پیوستگی باید a+1=2، پس a=1.",
+          "final_answer": "a=1",
+          "difficulty": "hard"
+        },
+        {
+          "id": "g11r-c5-prob-10",
+          "question": "حاصل lim(x→∞) (√(x²+1)-x) را محاسبه کنید.",
+          "solution": "عبارت را در هم‌یوغ ضرب می‌کنیم:\n(√(x²+1)-x)(√(x²+1)+x)/(√(x²+1)+x)=(x²+1-x²)/(√(x²+1)+x)=1/(√(x²+1)+x).\nبا میل x به بی‌نهایت، مخرج به بی‌نهایت میل می‌کند، پس حد برابر 0 است.",
+          "final_answer": "0",
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "chapter_number": 6,
+      "chapter_title": "مشتق و کاربردهای آن",
+      "mcq": [
+        {
+          "id": "g11r-c6-mcq-01",
+          "question": "مشتق تابع f(x)=x³ کدام است؟",
+          "options": [
+            "3x²",
+            "x²",
+            "3x³",
+            "3x"
+          ],
+          "correct_index": 0,
+          "explanation": "با قاعده توان: d/dx(xⁿ)=nxⁿ⁻¹، پس مشتق برابر 3x² است.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g11r-c6-mcq-02",
+          "question": "مشتق تابع f(x)=5x²-3x+7 کدام است؟",
+          "options": [
+            "10x-3",
+            "10x",
+            "5x-3",
+            "10x²-3"
+          ],
+          "correct_index": 0,
+          "explanation": "مشتق هر جمله: d/dx(5x²)=10x، d/dx(-3x)=-3، d/dx(7)=0.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g11r-c6-mcq-03",
+          "question": "مشتق تابع f(x)=(x²+1)(x-2) در x=1 کدام است؟",
+          "options": [
+            "0",
+            "1",
+            "-1",
+            "2"
+          ],
+          "correct_index": 0,
+          "explanation": "با قاعده ضرب: f'(x)=2x(x-2)+(x²+1)(1)=3x²-4x+1. در x=1: 3-4+1=0.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g11r-c6-mcq-04",
+          "question": "مشتق تابع f(x)=1/x در x=2 کدام است؟",
+          "options": [
+            "-1/4",
+            "1/4",
+            "-1/2",
+            "1/2"
+          ],
+          "correct_index": 0,
+          "explanation": "f'(x)=-1/x²، در x=2 برابر -1/4 است.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g11r-c6-mcq-05",
+          "question": "مشتق تابع f(x)=√x کدام است؟",
+          "options": [
+            "1/(2√x)",
+            "√x/2",
+            "1/√x",
+            "2√x"
+          ],
+          "correct_index": 0,
+          "explanation": "f(x)=x^(1/2) → f'(x)=(1/2)x^(-1/2)=1/(2√x).",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g11r-c6-mcq-06",
+          "question": "مشتق تابع f(x)=(3x+1)⁴ با استفاده از قاعده زنجیره‌ای کدام است؟",
+          "options": [
+            "12(3x+1)³",
+            "4(3x+1)³",
+            "12(3x+1)⁴",
+            "3(3x+1)³"
+          ],
+          "correct_index": 0,
+          "explanation": "f'(x)=4(3x+1)³×3=12(3x+1)³.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g11r-c6-mcq-07",
+          "question": "شیب خط مماس بر منحنی f(x)=x² در نقطه x=3 کدام است؟",
+          "options": [
+            "6",
+            "9",
+            "3",
+            "12"
+          ],
+          "correct_index": 0,
+          "explanation": "f'(x)=2x، در x=3 برابر 6 است.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "g11r-c6-mcq-08",
+          "question": "تابع f(x)=x²-4x+3 در کدام بازه صعودی است؟",
+          "options": [
+            "(2,∞)",
+            "(-∞,2)",
+            "ℝ",
+            "(-2,2)"
+          ],
+          "correct_index": 0,
+          "explanation": "f'(x)=2x-4>0 → x>2.",
+          "difficulty": "hard"
+        },
+        {
+          "id": "g11r-c6-mcq-09",
+          "question": "مشتق تابع f(x)=x/(x+1) کدام است؟",
+          "options": [
+            "1/(x+1)²",
+            "-1/(x+1)²",
+            "1/(x+1)",
+            "x/(x+1)²"
+          ],
+          "correct_index": 0,
+          "explanation": "با قاعده خارج‌قسمت: f'(x)=[(1)(x+1)-x(1)]/(x+1)²=1/(x+1)².",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g11r-c6-mcq-10",
+          "question": "نقطه اکسترمم تابع f(x)=x²-6x+5 کجاست؟",
+          "options": [
+            "(3,-4)",
+            "(3,4)",
+            "(6,-4)",
+            "(-3,-4)"
+          ],
+          "correct_index": 0,
+          "explanation": "f'(x)=2x-6=0 → x=3، f(3)=9-18+5=-4. نقطه کمینه (3,-4) است.",
+          "difficulty": "hard"
+        }
+      ],
+      "problems": [
+        {
+          "id": "g11r-c6-prob-01",
+          "question": "مشتق تابع f(x)=4x³-2x²+x-7 را بیابید.",
+          "solution": "d/dx(4x³)=12x²، d/dx(-2x²)=-4x، d/dx(x)=1، d/dx(-7)=0.",
+          "final_answer": "f'(x)=12x²-4x+1",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g11r-c6-prob-02",
+          "question": "مشتق تابع f(x)=(2x-1)(x+3) را با گسترش عبارت و سپس مشتق‌گیری بیابید.",
+          "solution": "f(x)=2x²+6x-x-3=2x²+5x-3.\nf'(x)=4x+5.",
+          "final_answer": "f'(x)=4x+5",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g11r-c6-prob-03",
+          "question": "معادله خط مماس بر منحنی y=x² در نقطه (2,4) را بنویسید.",
+          "solution": "f'(x)=2x، شیب در x=2 برابر 4 است.\nمعادله خط: y-4=4(x-2) → y=4x-8+4=4x-4.",
+          "final_answer": "y=4x-4",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g11r-c6-prob-04",
+          "question": "با استفاده از قاعده ضرب، مشتق f(x)=(x²+3)(2x-1) را بیابید.",
+          "solution": "f'(x)=2x(2x-1)+(x²+3)(2)=4x²-2x+2x²+6=6x²-2x+6.",
+          "final_answer": "f'(x)=6x²-2x+6",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g11r-c6-prob-05",
+          "question": "با استفاده از قاعده خارج‌قسمت، مشتق f(x)=(x-1)/(x+2) را بیابید.",
+          "solution": "f'(x)=[1×(x+2)-(x-1)×1]/(x+2)²=(x+2-x+1)/(x+2)²=3/(x+2)².",
+          "final_answer": "f'(x)=3/(x+2)²",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g11r-c6-prob-06",
+          "question": "با استفاده از قاعده زنجیره‌ای، مشتق f(x)=(x²-3x)⁵ را بیابید.",
+          "solution": "f'(x)=5(x²-3x)⁴×(2x-3).",
+          "final_answer": "f'(x)=5(x²-3x)⁴(2x-3)",
+          "difficulty": "hard"
+        },
+        {
+          "id": "g11r-c6-prob-07",
+          "question": "بازه‌های صعودی و نزولی تابع f(x)=x³-3x را بیابید.",
+          "solution": "f'(x)=3x²-3=3(x-1)(x+1). ریشه‌ها x=-1 و x=1 هستند.\nبرای x<-1: f'(x)>0 (صعودی). برای -1<x<1: f'(x)<0 (نزولی). برای x>1: f'(x)>0 (صعودی).",
+          "final_answer": "صعودی در (-∞,-1)∪(1,∞)، نزولی در (-1,1)",
+          "difficulty": "hard"
+        },
+        {
+          "id": "g11r-c6-prob-08",
+          "question": "نقاط اکسترمم نسبی تابع f(x)=x³-3x را بیابید و نوع آن‌ها را مشخص کنید.",
+          "solution": "طبق مسئله قبل، f'(x)=0 در x=-1 و x=1.\nدر x=-1: مشتق از مثبت به منفی تغییر می‌کند → بیشینه نسبی. f(-1)=-1+3=2.\nدر x=1: مشتق از منفی به مثبت تغییر می‌کند → کمینه نسبی. f(1)=1-3=-2.",
+          "final_answer": "بیشینه نسبی در (-1,2)، کمینه نسبی در (1,-2)",
+          "difficulty": "hard"
+        },
+        {
+          "id": "g11r-c6-prob-09",
+          "question": "معادله خط مماس بر منحنی f(x)=x³-2x در نقطه‌ای که شیب مماس برابر 1 است را بیابید.",
+          "solution": "f'(x)=3x²-2=1 → 3x²=3 → x²=1 → x=1 یا x=-1.\nدر x=1: f(1)=1-2=-1، خط: y+1=1(x-1) → y=x-2.\nدر x=-1: f(-1)=-1+2=1، خط: y-1=1(x+1) → y=x+2.",
+          "final_answer": "y=x-2 یا y=x+2",
+          "difficulty": "hard"
+        },
+        {
+          "id": "g11r-c6-prob-10",
+          "question": "هزینه تولید یک کارخانه برابر C(x)=x²-40x+500 است که x تعداد واحد تولیدی است. تعداد واحدهایی که هزینه را کمینه می‌کند و کمینه هزینه را بیابید.",
+          "solution": "C'(x)=2x-40=0 → x=20.\nچون C''(x)=2>0، این نقطه کمینه است.\nC(20)=400-800+500=100.",
+          "final_answer": "x=20 واحد، کمینه هزینه=100",
+          "difficulty": "hard"
+        }
+      ]
+    }
+  ]
+}

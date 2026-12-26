@@ -1,0 +1,1464 @@
+{
+  "grade": "پایه دهم",
+  "branch": "ریاضی‌فیزیک و علوم تجربی (ریاضی ۱)",
+  "book_title": "ریاضی ۱ (پایه دهم)",
+  "generated_note": "سوالات این مجموعه به سبک آزمون‌های رایج (کانون، گاما، تیزهوش) و بر اساس سرفصل‌های رسمی کتاب درسی، به صورت اصیل و غیرکپی تولید شده‌اند.",
+  "chapters": [
+    {
+      "chapter_number": 1,
+      "chapter_title": "مجموعه، الگو و دنباله",
+      "mcq": [
+        {
+          "id": "g10rt-c1-mcq-01",
+          "question": "تعداد زیرمجموعه‌های مجموعه A={۱،۲،۳،۴} چند تاست؟",
+          "options": [
+            "۸",
+            "۱۶",
+            "۲۴",
+            "۳۲"
+          ],
+          "correct_index": 1,
+          "explanation": "تعداد زیرمجموعه‌های یک مجموعه با n عضو برابر ۲^n است؛ برای n=۴ داریم ۲^۴=۱۶.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g10rt-c1-mcq-02",
+          "question": "اگر A={۱،۲،۳} و B={۲،۳،۴} باشد، A∩B کدام است؟",
+          "options": [
+            "{۱}",
+            "{۲،۳}",
+            "{۱،۴}",
+            "{۲،۳،۴}"
+          ],
+          "correct_index": 1,
+          "explanation": "اعضای مشترک دو مجموعه ۲ و ۳ هستند.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g10rt-c1-mcq-03",
+          "question": "در دنباله حسابی با جمله اول ۳ و قدر نسبت ۴، جمله دهم کدام است؟",
+          "options": [
+            "۳۵",
+            "۳۷",
+            "۳۹",
+            "۴۳"
+          ],
+          "correct_index": 2,
+          "explanation": "a₁₀=a₁+۹d=۳+۹×۴=۳۹.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c1-mcq-04",
+          "question": "مجموع ۲۰ جمله اول دنباله حسابی با a₁=۲ و d=۳ کدام است؟",
+          "options": [
+            "۵۸۰",
+            "۶۰۰",
+            "۶۱۰",
+            "۶۲۰"
+          ],
+          "correct_index": 2,
+          "explanation": "S₂۰=(۲۰/۲)(۲×۲+۱۹×۳)=۱۰×۶۱=۶۱۰.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c1-mcq-05",
+          "question": "در دنباله هندسی با a₁=۲ و r=۳، جمله پنجم کدام است؟",
+          "options": [
+            "۱۲۲",
+            "۱۴۴",
+            "۱۶۲",
+            "۱۸۶"
+          ],
+          "correct_index": 2,
+          "explanation": "a₅=a₁×r⁴=۲×۸۱=۱۶۲.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c1-mcq-06",
+          "question": "تعداد اعضای مجموعه توانی یک مجموعه با n عضو برابر است با:",
+          "options": [
+            "n²",
+            "۲n",
+            "n!",
+            "۲ⁿ"
+          ],
+          "correct_index": 3,
+          "explanation": "مجموعه توانی شامل تمام زیرمجموعه‌هاست و تعداد آن‌ها ۲ⁿ است.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g10rt-c1-mcq-07",
+          "question": "اگر n(A)=۵، n(B)=۳ و n(A∩B)=۲ باشد، n(A∪B) کدام است؟",
+          "options": [
+            "۴",
+            "۵",
+            "۶",
+            "۸"
+          ],
+          "correct_index": 2,
+          "explanation": "n(A∪B)=n(A)+n(B)-n(A∩B)=۵+۳-۲=۶.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c1-mcq-08",
+          "question": "در دنباله فیبوناچی ۱،۱،۲،۳،۵،۸،... جمله هشتم کدام است؟",
+          "options": [
+            "۱۳",
+            "۱۷",
+            "۲۱",
+            "۲۴"
+          ],
+          "correct_index": 2,
+          "explanation": "ادامه دنباله: ۱،۱،۲،۳،۵،۸،۱۳،۲۱ → جمله هشتم ۲۱ است.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c1-mcq-09",
+          "question": "در الگوی عددی ۲،۵،۸،۱۱،... جمله پانزدهم کدام است؟",
+          "options": [
+            "۳۸",
+            "۴۱",
+            "۴۴",
+            "۴۷"
+          ],
+          "correct_index": 2,
+          "explanation": "a_n=۳n-۱، برای n=۱۵: ۳×۱۵-۱=۴۴.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c1-mcq-10",
+          "question": "مجموعه اعداد اول کوچک‌تر از ۱۰ چند عضو دارد؟",
+          "options": [
+            "۳",
+            "۴",
+            "۵",
+            "۶"
+          ],
+          "correct_index": 1,
+          "explanation": "اعداد اول کوچک‌تر از ۱۰ عبارت‌اند از {۲،۳،۵،۷} که ۴ عضو دارد.",
+          "difficulty": "easy"
+        }
+      ],
+      "problems": [
+        {
+          "id": "g10rt-c1-prob-01",
+          "question": "در دنباله حسابی با a₁=۵ و d=۷، کدام جمله برابر ۱۰۳ است؟ n را بیابید.",
+          "solution": "a_n=a₁+(n-۱)d ⇒ ۱۰۳=۵+(n-۱)×۷ ⇒ ۹۸=(n-۱)×۷ ⇒ n-۱=۱۴ ⇒ n=۱۵.",
+          "final_answer": "n=۱۵",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c1-prob-02",
+          "question": "مجموع ۱۵ جمله اول دنباله حسابی ۴،۷،۱۰،... را بیابید.",
+          "solution": "d=۳، S₁۵=(۱۵/۲)(۲×۴+۱۴×۳)=(۱۵/۲)(۸+۴۲)=(۱۵/۲)×۵۰=۳۷۵.",
+          "final_answer": "۳۷۵",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c1-prob-03",
+          "question": "مجموع ۶ جمله اول دنباله هندسی با a₁=۳ و r=۲ را بیابید.",
+          "solution": "Sₙ=a₁(rⁿ-۱)/(r-۱)=۳(۲⁶-۱)/(۲-۱)=۳×۶۳=۱۸۹.",
+          "final_answer": "۱۸۹",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c1-prob-04",
+          "question": "اگر A مجموعه اعداد طبیعی زوج کوچک‌تر از ۱۰ و B مجموعه اعداد طبیعی کوچک‌تر یا مساوی ۶ باشد، A∩B و A∪B را بیابید.",
+          "solution": "A={۲،۴،۶،۸}، B={۱،۲،۳،۴،۵،۶}. A∩B اعضای مشترک: {۲،۴،۶}. A∪B اجتماع بدون تکرار: {۱،۲،۳،۴،۵،۶،۸}.",
+          "final_answer": "A∩B={۲،۴،۶} و A∪B={۱،۲،۳،۴،۵،۶،۸}",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c1-prob-05",
+          "question": "سه جمله متوالی یک دنباله حسابی به‌صورت x-۲، x+۱، ۲x+۱ هستند. x و جملات دنباله را بیابید.",
+          "solution": "تفاضل جملات متوالی باید برابر باشد: (x+۱)-(x-۲)=۳ و (۲x+۱)-(x+۱)=x. پس باید x=۳. جملات: ۱، ۴، ۷ که تفاضل ثابت ۳ دارند.",
+          "final_answer": "x=۳ و جملات ۱، ۴، ۷",
+          "difficulty": "hard"
+        },
+        {
+          "id": "g10rt-c1-prob-06",
+          "question": "در یک دنباله هندسی، جمله دوم ۶ و جمله پنجم ۴۸ است. قدر نسبت و جمله اول را بیابید.",
+          "solution": "a₂=a₁r=۶ و a₅=a₁r⁴=۴۸. با تقسیم: r³=۴۸/۶=۸ ⇒ r=۲. سپس a₁=۶/۲=۳.",
+          "final_answer": "r=۲ و a₁=۳",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c1-prob-07",
+          "question": "اگر مجموع n جمله اول یک دنباله حسابی برابر Sₙ=۳n²+۲n باشد، جمله n ام و جمله اول را بیابید.",
+          "solution": "a_n=Sₙ-S_(n-۱)=۳n²+۲n-[۳(n-۱)²+۲(n-۱)]=۶n-۱. برای n=۱: a₁=۶×۱-۱=۵ که با S₁=۵ سازگار است.",
+          "final_answer": "a_n=۶n-۱ و a₁=۵",
+          "difficulty": "hard"
+        },
+        {
+          "id": "g10rt-c1-prob-08",
+          "question": "تعداد زیرمجموعه‌های ۳ عضوی یک مجموعه ۶ عضوی را بیابید.",
+          "solution": "تعداد زیرمجموعه‌های k عضوی از مجموعه n عضوی برابر C(n,k) است: C(۶,۳)=۶!/(۳!۳!)=۲۰.",
+          "final_answer": "۲۰",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c1-prob-09",
+          "question": "در یک دنباله حسابی، مجموع ۱۰ جمله اول برابر ۱۵۵ و جمله اول برابر ۲ است. قدر نسبت d را بیابید.",
+          "solution": "S₁۰=(۱۰/۲)(۲×۲+۹d)=۱۵۵ ⇒ ۵(۴+۹d)=۱۵۵ ⇒ ۴+۹d=۳۱ ⇒ ۹d=۲۷ ⇒ d=۳.",
+          "final_answer": "d=۳",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c1-prob-10",
+          "question": "اگر n(A)=۴، n(B)=۷ و n(A∪B)=۹ باشد، n(A∩B) را بیابید.",
+          "solution": "از رابطه n(A∪B)=n(A)+n(B)-n(A∩B) داریم: n(A∩B)=۴+۷-۹=۲.",
+          "final_answer": "۲",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "chapter_number": 2,
+      "chapter_title": "مثلثات",
+      "mcq": [
+        {
+          "id": "g10rt-c2-mcq-01",
+          "question": "مقدار sin۶۰° کدام است؟",
+          "options": [
+            "۱/۲",
+            "√۲/۲",
+            "√۳/۲",
+            "۱"
+          ],
+          "correct_index": 2,
+          "explanation": "sin۶۰°=√۳/۲ یکی از مقادیر ویژه مثلثاتی است.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g10rt-c2-mcq-02",
+          "question": "مقدار cos۴۵° کدام است؟",
+          "options": [
+            "√۳/۲",
+            "√۲/۲",
+            "۱/۲",
+            "۰"
+          ],
+          "correct_index": 1,
+          "explanation": "cos۴۵°=√۲/۲ از مقادیر ویژه مثلثاتی است.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g10rt-c2-mcq-03",
+          "question": "مقدار tan۶۰° کدام است؟",
+          "options": [
+            "۱",
+            "√۳/۳",
+            "√۳",
+            "۲"
+          ],
+          "correct_index": 2,
+          "explanation": "tan۶۰°=sin۶۰°/cos۶۰°=(√۳/۲)/(۱/۲)=√۳.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g10rt-c2-mcq-04",
+          "question": "زاویه ۱۵۰ درجه بر حسب رادیان کدام است؟",
+          "options": [
+            "π/۳",
+            "۲π/۳",
+            "۵π/۶",
+            "۷π/۶"
+          ],
+          "correct_index": 2,
+          "explanation": "هر درجه برابر π/۱۸۰ رادیان است: ۱۵۰×π/۱۸۰=۵π/۶.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c2-mcq-05",
+          "question": "اگر sinθ=۳/۵ و θ در ربع اول باشد، cosθ کدام است؟",
+          "options": [
+            "۴/۵",
+            "۳/۴",
+            "۲/۵",
+            "۱/۲"
+          ],
+          "correct_index": 0,
+          "explanation": "با مثلث قائم‌الزاویه ۳-۴-۵: cosθ=۴/۵.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c2-mcq-06",
+          "question": "مقدار sin(۹۰°-θ) برابر است با:",
+          "options": [
+            "sinθ",
+            "cosθ",
+            "-sinθ",
+            "tanθ"
+          ],
+          "correct_index": 1,
+          "explanation": "بر اساس اتحاد زوایای متمم: sin(۹۰°-θ)=cosθ.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c2-mcq-07",
+          "question": "در یک مثلث قائم‌الزاویه، یک زاویه ۳۰ درجه و وتر برابر ۱۰ است. ضلع روبه‌رو به این زاویه کدام است؟",
+          "options": [
+            "۳",
+            "۵",
+            "۷",
+            "۸۶۶"
+          ],
+          "correct_index": 1,
+          "explanation": "ضلع روبه‌رو=وتر×sin۳۰°=۱۰×(۱/۲)=۵.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c2-mcq-08",
+          "question": "مقدار cot۴۵° کدام است؟",
+          "options": [
+            "۰",
+            "۱/۲",
+            "۱",
+            "√۲"
+          ],
+          "correct_index": 2,
+          "explanation": "cot۴۵°=cos۴۵°/sin۴۵°=۱.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g10rt-c2-mcq-09",
+          "question": "مقدار sin۰°+cos۰° کدام است؟",
+          "options": [
+            "۰",
+            "۱",
+            "۲",
+            "-۱"
+          ],
+          "correct_index": 1,
+          "explanation": "sin۰°=۰ و cos۰°=۱، پس مجموع برابر ۱ است.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g10rt-c2-mcq-10",
+          "question": "دوره تناوب تابع sinx کدام است؟",
+          "options": [
+            "π",
+            "π/۲",
+            "۲π",
+            "۴π"
+          ],
+          "correct_index": 2,
+          "explanation": "تابع sinx با دوره تناوب ۲π تکرار می‌شود.",
+          "difficulty": "easy"
+        }
+      ],
+      "problems": [
+        {
+          "id": "g10rt-c2-prob-01",
+          "question": "در مثلث قائم‌الزاویه ABC با زاویه قائمه در C و زاویه A=۳۰°، اگر ضلع روبه‌رو به زاویه A برابر ۶ باشد، وتر و ضلع دیگر را بیابید.",
+          "solution": "ضلع روبه‌رو=وتر×sin۳۰° ⇒ ۶=c×(۱/۲) ⇒ c=۱۲ (وتر). ضلع مجاور b=c×cos۳۰°=۱۲×(√۳/۲)=۶√۳.",
+          "final_answer": "وتر=۱۲ و ضلع دیگر=۶√۳",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c2-prob-02",
+          "question": "با استفاده از فرمول sin(۴۵°+۳۰°)، مقدار دقیق sin۷۵° را بیابید.",
+          "solution": "sin(A+B)=sinAcosB+cosAsinB ⇒ sin۷۵°=sin۴۵°cos۳۰°+cos۴۵°sin۳۰°=(√۲/۲)(√۳/۲)+(√۲/۲)(۱/۲)=(√۶+√۲)/۴.",
+          "final_answer": "sin۷۵°=(√۶+√۲)/۴",
+          "difficulty": "hard"
+        },
+        {
+          "id": "g10rt-c2-prob-03",
+          "question": "اگر cosθ=۵/۱۳ و θ در ربع اول باشد، sinθ و tanθ را بیابید.",
+          "solution": "مثلث قائم‌الزاویه با اضلاع ۵-۱۲-۱۳: چون cosθ=۵/۱۳ (مجاور/وتر)، ضلع مقابل=۱۲، پس sinθ=۱۲/۱۳ و tanθ=۱۲/۵.",
+          "final_answer": "sinθ=۱۲/۱۳ و tanθ=۱۲/۵",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c2-prob-04",
+          "question": "دو ضلع یک مثلث قائم‌الزاویه ۵ و ۱۲ است. وتر و مقدار sin و cos زاویه روبه‌رو به ضلع ۵ را بیابید.",
+          "solution": "وتر=√(۵²+۱۲²)=√(۲۵+۱۴۴)=√۱۶۹=۱۳. برای زاویه روبه‌رو به ضلع ۵: sin=۵/۱۳ و cos=۱۲/۱۳.",
+          "final_answer": "وتر=۱۳، sin=۵/۱۳، cos=۱۲/۱۳",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c2-prob-05",
+          "question": "مقدار عبارت ۲sin۳۰°cos۳۰° را محاسبه و با sin۶۰° مقایسه کنید.",
+          "solution": "۲sin۳۰°cos۳۰°=۲×(۱/۲)×(√۳/۲)=√۳/۲ که دقیقاً برابر sin۶۰° است (اتحاد sin۲θ=۲sinθcosθ).",
+          "final_answer": "۲sin۳۰°cos۳۰°=√۳/۲=sin۶۰°",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c2-prob-06",
+          "question": "ناظری از فاصله ۲۰ متری پای یک درخت، بالای آن را با زاویه ارتفاع ۴۵ درجه می‌بیند. ارتفاع درخت را بیابید.",
+          "solution": "h=۲۰×tan۴۵°=۲۰×۱=۲۰.",
+          "final_answer": "۲۰ متر",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g10rt-c2-prob-07",
+          "question": "زاویه ۲۱۰ درجه را به رادیان تبدیل کرده و مقدار sin آن را بیابید.",
+          "solution": "۲۱۰°=۲۱۰×π/۱۸۰=۷π/۶. چون ۲۱۰° در ربع سوم است: sin۲۱۰°=-sin۳۰°=-۱/۲.",
+          "final_answer": "۲۱۰°=۷π/۶ رادیان و sin۲۱۰°=-۱/۲",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c2-prob-08",
+          "question": "اگر tanθ=۱ و θ در ربع سوم باشد، sinθ و cosθ را بیابید.",
+          "solution": "در ربع سوم، tanθ=۱ متناظر با θ=۱۸۰°+۴۵°=۲۲۵°. در این ربع هر دو sin و cos منفی‌اند: sin۲۲۵°=-√۲/۲ و cos۲۲۵°=-√۲/۲.",
+          "final_answer": "sinθ=-√۲/۲ و cosθ=-√۲/۲",
+          "difficulty": "hard"
+        },
+        {
+          "id": "g10rt-c2-prob-09",
+          "question": "در مثلث قائم‌الزاویه‌ای زاویه ۶۰ درجه دارد و ضلع مجاور به آن زاویه برابر ۴ است. محیط مثلث را بیابید.",
+          "solution": "ضلع روبه‌رو=۴×tan۶۰°=۴√۳. وتر=۴/cos۶۰°=۴/(۱/۲)=۸. محیط=۴+۴√۳+۸=۱۲+۴√۳.",
+          "final_answer": "محیط=۱۲+۴√۳",
+          "difficulty": "hard"
+        },
+        {
+          "id": "g10rt-c2-prob-10",
+          "question": "ارتفاع یک ساختمان از دو نقطه که فاصله آن‌ها از هم ۲۰ متر است، با زاویه ارتفاع ۶۰ درجه (نقطه نزدیک) و ۳۰ درجه (نقطه دور) دیده می‌شود. ارتفاع ساختمان را بیابید.",
+          "solution": "فرض کنید h ارتفاع و x فاصله نقطه نزدیک از پایه باشد: tan۶۰°=h/x ⇒ x=h/√۳. برای نقطه دور: tan۳۰°=h/(x+۲۰) ⇒ x+۲۰=h√۳. با جایگذاری: h√۳-h/√۳=۲۰ ⇒ h×(۲/√۳)=۲۰ ⇒ h=۱۰√۳.",
+          "final_answer": "ارتفاع ساختمان=۱۰√۳ متر (تقریباً ۳/۱۷ متر)",
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "chapter_number": 3,
+      "chapter_title": "توان‌های گویا و عبارت‌های جبری",
+      "mcq": [
+        {
+          "id": "g10rt-c3-mcq-01",
+          "question": "حاصل ساده‌شده x^(۲/۳)×x^(۱/۳) کدام است؟",
+          "options": [
+            "x^(۱/۳)",
+            "x",
+            "x²",
+            "x^(۲/۹)"
+          ],
+          "correct_index": 1,
+          "explanation": "در ضرب توان‌های هم‌پایه، توان‌ها جمع می‌شوند: ۲/۳+۱/۳=۱، پس حاصل x است.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c3-mcq-02",
+          "question": "مقدار ۸^(۱/۳) کدام است؟",
+          "options": [
+            "۲",
+            "۳",
+            "۴",
+            "۸"
+          ],
+          "correct_index": 0,
+          "explanation": "۸^(۱/۳) ریشه سوم ۸ است که برابر ۲ می‌شود چون ۲³=۸.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g10rt-c3-mcq-03",
+          "question": "حاصل (x²)³ کدام است؟",
+          "options": [
+            "x⁵",
+            "x⁶",
+            "x⁸",
+            "۲x³"
+          ],
+          "correct_index": 1,
+          "explanation": "در توان‌رسانی به توان، توان‌ها ضرب می‌شوند: ۲×۳=۶.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g10rt-c3-mcq-04",
+          "question": "مقدار ۲۷^(۲/۳) کدام است؟",
+          "options": [
+            "۳",
+            "۶",
+            "۹",
+            "۲۷"
+          ],
+          "correct_index": 2,
+          "explanation": "۲۷^(۱/۳)=۳، سپس ۳²=۹.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c3-mcq-05",
+          "question": "حاصل بسط (a+b)² کدام است؟",
+          "options": [
+            "a²+b²",
+            "a²-b²",
+            "a²+۲ab+b²",
+            "a²-۲ab+b²"
+          ],
+          "correct_index": 2,
+          "explanation": "اتحاد مربع مجموع: (a+b)²=a²+۲ab+b².",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g10rt-c3-mcq-06",
+          "question": "حاصل (a-b)(a+b) کدام است؟",
+          "options": [
+            "a²+b²",
+            "a²-b²",
+            "a²-۲ab+b²",
+            "۲a²-۲b²"
+          ],
+          "correct_index": 1,
+          "explanation": "اتحاد مزدوج (اختلاف مربعات): (a-b)(a+b)=a²-b².",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g10rt-c3-mcq-07",
+          "question": "مقدار ۴^(-۱/۲) کدام است؟",
+          "options": [
+            "-۲",
+            "۱/۲",
+            "۲",
+            "-۱/۴"
+          ],
+          "correct_index": 1,
+          "explanation": "۴^(-۱/۲)=۱/۴^(۱/۲)=۱/۲.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c3-mcq-08",
+          "question": "برای x≥۰، ساده‌شده √(x⁴) کدام است؟",
+          "options": [
+            "x",
+            "x²",
+            "x³",
+            "۲x²"
+          ],
+          "correct_index": 1,
+          "explanation": "√(x⁴)=x^(۴/۲)=x².",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g10rt-c3-mcq-09",
+          "question": "حاصل‌ضرب (x-۳)(x+۵) کدام است؟",
+          "options": [
+            "x²+۲x-۱۵",
+            "x²-۲x-۱۵",
+            "x²+۸x+۱۵",
+            "x²-۸x-۱۵"
+          ],
+          "correct_index": 0,
+          "explanation": "با تجزیه: x²+۵x-۳x-۱۵=x²+۲x-۱۵.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c3-mcq-10",
+          "question": "مقدار ۱۶^(۳/۴) کدام است؟",
+          "options": [
+            "۴",
+            "۶",
+            "۸",
+            "۱۶"
+          ],
+          "correct_index": 2,
+          "explanation": "۱۶^(۱/۴)=۲، سپس ۲³=۸.",
+          "difficulty": "medium"
+        }
+      ],
+      "problems": [
+        {
+          "id": "g10rt-c3-prob-01",
+          "question": "عبارت (x³)^(۲/۳) را ساده کنید.",
+          "solution": "توان در توان ضرب می‌شود: ۳×(۲/۳)=۲، پس حاصل x² است.",
+          "final_answer": "x²",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g10rt-c3-prob-02",
+          "question": "عبارت ۲x^(۱/۲)×۳x^(۳/۲) را ساده کنید.",
+          "solution": "ضرایب عددی را ضرب و توان‌های x را جمع می‌کنیم: ۲×۳=۶ و ۱/۲+۳/۲=۲، پس حاصل ۶x² است.",
+          "final_answer": "۶x²",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c3-prob-03",
+          "question": "عبارت (a²b³)²÷(ab²) را ساده کنید.",
+          "solution": "(a²b³)²=a⁴b⁶. سپس a⁴b⁶÷(ab²)=a^(۴-۱)b^(۶-۲)=a³b⁴.",
+          "final_answer": "a³b⁴",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c3-prob-04",
+          "question": "عبارت (۲x-۳)² را بسط دهید.",
+          "solution": "با اتحاد مربع تفاضل: (۲x)²-۲×۲x×۳+۳²=۴x²-۱۲x+۹.",
+          "final_answer": "۴x²-۱۲x+۹",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c3-prob-05",
+          "question": "عبارت x²-۹ را تجزیه کنید.",
+          "solution": "با اتحاد مزدوج: x²-۹=x²-۳²=(x-۳)(x+۳).",
+          "final_answer": "(x-۳)(x+۳)",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g10rt-c3-prob-06",
+          "question": "عبارت x²-۵x+۶ را تجزیه کنید.",
+          "solution": "دو عدد که حاصل‌ضرب‌شان ۶ و مجموعشان -۵ باشد: -۲ و -۳. پس (x-۲)(x-۳).",
+          "final_answer": "(x-۲)(x-۳)",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c3-prob-07",
+          "question": "با فرمول a³-b³=(a-b)(a²+ab+b²)، مقدار a³-b³ را برای a=۳ و b=۱ محاسبه کنید.",
+          "solution": "a-b=۲ و a²+ab+b²=۹+۳+۱=۱۳. حاصل‌ضرب=۲×۱۳=۲۶. بررسی مستقیم: ۳³-۱³=۲۷-۱=۲۶.",
+          "final_answer": "۲۶",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c3-prob-08",
+          "question": "عبارت (x+۲)(x²-۲x+۴) را ساده کنید.",
+          "solution": "این فرم اتحاد مجموع مکعبات است: a³+b³ با a=x و b=۲، پس حاصل x³+۸ است.",
+          "final_answer": "x³+۸",
+          "difficulty": "hard"
+        },
+        {
+          "id": "g10rt-c3-prob-09",
+          "question": "مقدار ۳^(۱/۲)×۳^(۳/۲) را ساده و محاسبه کنید.",
+          "solution": "توان‌ها جمع می‌شوند: ۱/۲+۳/۲=۲، پس ۳²=۹.",
+          "final_answer": "۹",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c3-prob-10",
+          "question": "برای x≠۲، عبارت (x²-۴)/(x-۲) را ساده کنید.",
+          "solution": "x²-۴=(x-۲)(x+۲)، پس (x-۲)(x+۲)/(x-۲)=x+۲ (برای x≠۲).",
+          "final_answer": "x+۲",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "chapter_number": 4,
+      "chapter_title": "معادله‌ها و نامعادله‌ها",
+      "mcq": [
+        {
+          "id": "g10rt-c4-mcq-01",
+          "question": "جواب معادله ۲x+۵=۱۳ کدام است؟",
+          "options": [
+            "۳",
+            "۴",
+            "۵",
+            "۶"
+          ],
+          "correct_index": 1,
+          "explanation": "۲x=۱۳-۵=۸ ⇒ x=۴.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g10rt-c4-mcq-02",
+          "question": "جواب معادله x²-۹=۰ کدام است؟",
+          "options": [
+            "x=۳",
+            "x=-۳",
+            "x=±۳",
+            "x=۹"
+          ],
+          "correct_index": 2,
+          "explanation": "x²=۹ ⇒ x=۳ یا x=-۳.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g10rt-c4-mcq-03",
+          "question": "مجموعه جواب نامعادله ۲x-۴>۰ کدام است؟",
+          "options": [
+            "x>۲",
+            "x<۲",
+            "x>-۲",
+            "x<-۲"
+          ],
+          "correct_index": 0,
+          "explanation": "۲x>۴ ⇒ x>۲.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g10rt-c4-mcq-04",
+          "question": "جواب‌های معادله x²-۵x+۶=۰ کدام‌اند؟",
+          "options": [
+            "۱ و ۶",
+            "۲ و ۳",
+            "-۲ و -۳",
+            "۲ و ۶"
+          ],
+          "correct_index": 1,
+          "explanation": "تجزیه: (x-۲)(x-۳)=۰ ⇒ x=۲ یا x=۳.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c4-mcq-05",
+          "question": "ریشه‌های معادله x²-۴=۰ کدام‌اند؟",
+          "options": [
+            "x=۲",
+            "x=-۲",
+            "x=±۲",
+            "x=۴"
+          ],
+          "correct_index": 2,
+          "explanation": "x²=۴ ⇒ x=۲ یا x=-۲.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g10rt-c4-mcq-06",
+          "question": "جواب نامعادله -۲x>۶ کدام است؟",
+          "options": [
+            "x>-۳",
+            "x<-۳",
+            "x>۳",
+            "x<۳"
+          ],
+          "correct_index": 1,
+          "explanation": "با تقسیم بر عدد منفی -۲ جهت نامعادله برعکس می‌شود: x<-۳.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c4-mcq-07",
+          "question": "معادله x²+۴=۰ در مجموعه اعداد حقیقی چند ریشه دارد؟",
+          "options": [
+            "۰",
+            "۱",
+            "۲",
+            "۴"
+          ],
+          "correct_index": 0,
+          "explanation": "چون x²=-۴ که منفی است، هیچ ریشه حقیقی ندارد.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c4-mcq-08",
+          "question": "جواب‌های معادله |x-۳|=۵ کدام‌اند؟",
+          "options": [
+            "۸ و -۲",
+            "۲ و -۸",
+            "۸ و ۲",
+            "-۵ و ۵"
+          ],
+          "correct_index": 0,
+          "explanation": "x-۳=۵ ⇒ x=۸ یا x-۳=-۵ ⇒ x=-۲.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c4-mcq-09",
+          "question": "دیسکریمینان معادله x²-۶x+۹=۰ و تعداد ریشه‌های آن کدام است؟",
+          "options": [
+            "D=۰، یک ریشه مضاعف",
+            "D=۳۶، دو ریشه",
+            "D=-۳۶، بدون ریشه",
+            "D=۱۲، دو ریشه"
+          ],
+          "correct_index": 0,
+          "explanation": "D=b²-۴ac=۳۶-۳۶=۰، پس معادله یک ریشه مضاعف (x=۳) دارد.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c4-mcq-10",
+          "question": "جواب‌های معادله (x-۱)(x+۴)=۰ کدام‌اند؟",
+          "options": [
+            "x=۱ یا x=۴",
+            "x=۱ یا x=-۴",
+            "x=-۱ یا x=۴",
+            "x=-۱ یا x=-۴"
+          ],
+          "correct_index": 1,
+          "explanation": "هر عامل برابر صفر قرار داده می‌شود: x-۱=۰ ⇒ x=۱ یا x+۴=۰ ⇒ x=-۴.",
+          "difficulty": "easy"
+        }
+      ],
+      "problems": [
+        {
+          "id": "g10rt-c4-prob-01",
+          "question": "معادله ۳x-۷=۲x+۵ را حل کنید.",
+          "solution": "۳x-۲x=۵+۷ ⇒ x=۱۲.",
+          "final_answer": "x=۱۲",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g10rt-c4-prob-02",
+          "question": "معادله x²-۷x+۱۲=۰ را حل کنید.",
+          "solution": "تجزیه: (x-۳)(x-۴)=۰ ⇒ x=۳ یا x=۴.",
+          "final_answer": "x=۳ یا x=۴",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c4-prob-03",
+          "question": "نامعادله ۳x-۲≤۷x+۶ را حل کنید.",
+          "solution": "۳x-۷x≤۶+۲ ⇒ -۴x≤۸ ⇒ (با تقسیم بر -۴ و تغییر جهت) x≥-۲.",
+          "final_answer": "x≥-۲",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c4-prob-04",
+          "question": "معادله درجه دوم ۲x²-۵x-۳=۰ را با فرمول ریشه‌ها حل کنید.",
+          "solution": "D=(-۵)²-۴×۲×(-۳)=۲۵+۲۴=۴۹. x=(۵±۷)/۴ ⇒ x=۳ یا x=-۱/۲.",
+          "final_answer": "x=۳ یا x=-۱/۲",
+          "difficulty": "hard"
+        },
+        {
+          "id": "g10rt-c4-prob-05",
+          "question": "دستگاه معادلات x+y=۱۰ و x-y=۲ را حل کنید.",
+          "solution": "با جمع دو معادله: ۲x=۱۲ ⇒ x=۶. سپس از معادله اول: y=۱۰-۶=۴.",
+          "final_answer": "x=۶ و y=۴",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c4-prob-06",
+          "question": "معادله x²-۲x-۱۵=۰ را حل کنید.",
+          "solution": "دو عدد با حاصل‌ضرب -۱۵ و مجموع -۲: ۵ و -۳. پس (x-۵)(x+۳)=۰ ⇒ x=۵ یا x=-۳.",
+          "final_answer": "x=۵ یا x=-۳",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c4-prob-07",
+          "question": "نامعادله x²-۵x+۶>۰ را حل کنید.",
+          "solution": "ریشه‌های معادله مرزی x²-۵x+۶=۰ برابر ۲ و ۳ هستند. چون ضریب x² مثبت است، نامعادله در خارج بازه ریشه‌ها برقرار است.",
+          "final_answer": "x<۲ یا x>۳",
+          "difficulty": "hard"
+        },
+        {
+          "id": "g10rt-c4-prob-08",
+          "question": "معادله |۲x-۱|=۷ را حل کنید.",
+          "solution": "۲x-۱=۷ ⇒ x=۴ یا ۲x-۱=-۷ ⇒ x=-۳.",
+          "final_answer": "x=۴ یا x=-۳",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c4-prob-09",
+          "question": "بدون حل مستقیم معادله x²-۷x+۱۰=۰، مجموع و حاصل‌ضرب ریشه‌ها را با روابط بین ریشه و ضرایب بیابید.",
+          "solution": "برای معادله ax²+bx+c=۰: مجموع ریشه‌ها=-b/a=۷ و حاصل‌ضرب ریشه‌ها=c/a=۱۰. (بررسی: ریشه‌ها ۲ و ۵ هستند که ۲+۵=۷ و ۲×۵=۱۰.)",
+          "final_answer": "مجموع=۷ و حاصل‌ضرب=۱۰",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c4-prob-10",
+          "question": "دستگاه معادلات ۲x+۳y=۱۲ و x-y=۱ را حل کنید.",
+          "solution": "از معادله دوم: x=y+۱. در معادله اول جای‌گذاری می‌کنیم: ۲(y+۱)+۳y=۱۲ ⇒ ۵y+۲=۱۲ ⇒ y=۲. سپس x=۳.",
+          "final_answer": "x=۳ و y=۲",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "chapter_number": 5,
+      "chapter_title": "تابع",
+      "mcq": [
+        {
+          "id": "g10rt-c5-mcq-01",
+          "question": "اگر f(x)=۲x+۳ باشد، f(۴) کدام است؟",
+          "options": [
+            "۷",
+            "۹",
+            "۱۰",
+            "۱۱"
+          ],
+          "correct_index": 3,
+          "explanation": "f(۴)=۲×۴+۳=۸+۳=۱۱.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g10rt-c5-mcq-02",
+          "question": "اگر f(x)=x²-۱ باشد، f(-۲) کدام است؟",
+          "options": [
+            "-۵",
+            "-۳",
+            "۳",
+            "۵"
+          ],
+          "correct_index": 2,
+          "explanation": "f(-۲)=(-۲)²-۱=۴-۱=۳.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g10rt-c5-mcq-03",
+          "question": "دامنه تابع f(x)=۱/(x-۳) کدام است؟",
+          "options": [
+            "همه اعداد حقیقی",
+            "x≠۰",
+            "x≠۳",
+            "x≥۳"
+          ],
+          "correct_index": 2,
+          "explanation": "چون مخرج نباید صفر شود، باید x≠۳.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c5-mcq-04",
+          "question": "اگر f(x)=۳x-۱ و g(x)=x+۲ باشد، (f∘g)(۱) کدام است؟",
+          "options": [
+            "۵",
+            "۶",
+            "۸",
+            "۹"
+          ],
+          "correct_index": 2,
+          "explanation": "g(۱)=۱+۲=۳، سپس f(۳)=۳×۳-۱=۸.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c5-mcq-05",
+          "question": "دامنه تابع f(x)=√(x-۲) کدام است؟",
+          "options": [
+            "x≤۲",
+            "x≥۲",
+            "x≠۲",
+            "همه اعداد حقیقی"
+          ],
+          "correct_index": 1,
+          "explanation": "عبارت زیر رادیکال باید نامنفی باشد: x-۲≥۰ ⇒ x≥۲.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c5-mcq-06",
+          "question": "اگر f(x)=x² باشد، f(f(۱)) کدام است؟",
+          "options": [
+            "۰",
+            "۱",
+            "۲",
+            "۴"
+          ],
+          "correct_index": 1,
+          "explanation": "f(۱)=۱، سپس f(۱)=۱.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g10rt-c5-mcq-07",
+          "question": "برد تابع f(x)=x² روی اعداد حقیقی کدام است؟",
+          "options": [
+            "y≤۰",
+            "y≥۰",
+            "همه اعداد حقیقی",
+            "y≠۰"
+          ],
+          "correct_index": 1,
+          "explanation": "چون مربع هر عدد حقیقی نامنفی است، برد y≥۰ است.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c5-mcq-08",
+          "question": "اگر f(x)=۲x-۵ و f(a)=۹ باشد، a کدام است؟",
+          "options": [
+            "۵",
+            "۶",
+            "۷",
+            "۸"
+          ],
+          "correct_index": 2,
+          "explanation": "۲a-۵=۹ ⇒ ۲a=۱۴ ⇒ a=۷.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c5-mcq-09",
+          "question": "اگر برای هر x داشته باشیم f(x)=۵ (تابع ثابت)، f(۱۰۰) کدام است؟",
+          "options": [
+            "۰",
+            "۵",
+            "۱۰۰",
+            "۱۰۵"
+          ],
+          "correct_index": 1,
+          "explanation": "تابع ثابت برای هر ورودی همان مقدار ثابت را برمی‌گرداند: f(۱۰۰)=۵.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g10rt-c5-mcq-10",
+          "question": "اگر g(x)=x-۱ و f(x)=۲x باشد، (g∘f)(۳) کدام است؟",
+          "options": [
+            "۳",
+            "۴",
+            "۵",
+            "۶"
+          ],
+          "correct_index": 2,
+          "explanation": "f(۳)=۶، سپس g(۶)=۶-۱=۵.",
+          "difficulty": "medium"
+        }
+      ],
+      "problems": [
+        {
+          "id": "g10rt-c5-prob-01",
+          "question": "اگر f(x)=۲x²-۳x+۱ باشد، مقدار f(۲) و f(-۱) را بیابید.",
+          "solution": "f(۲)=۲×۴-۳×۲+۱=۸-۶+۱=۳. f(-۱)=۲×۱-۳×(-۱)+۱=۲+۳+۱=۶.",
+          "final_answer": "f(۲)=۳ و f(-۱)=۶",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c5-prob-02",
+          "question": "دامنه تابع f(x)=(x+۱)/(x²-۴) را بیابید.",
+          "solution": "مخرج نباید صفر شود: x²-۴=۰ ⇒ x=۲ یا x=-۲. پس دامنه شامل همه اعداد حقیقی به‌جز ۲ و -۲ است.",
+          "final_answer": "x≠۲ و x≠-۲",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c5-prob-03",
+          "question": "اگر f(x)=۳x+۲ باشد، تابع معکوس آن را بیابید و f⁻¹(۱۱) را محاسبه کنید.",
+          "solution": "از y=۳x+۲، x را بر حسب y می‌نویسیم: x=(y-۲)/۳، پس f⁻¹(x)=(x-۲)/۳. برای x=۱۱: f⁻¹(۱۱)=(۱۱-۲)/۳=۳.",
+          "final_answer": "f⁻¹(x)=(x-۲)/۳ و f⁻¹(۱۱)=۳",
+          "difficulty": "hard"
+        },
+        {
+          "id": "g10rt-c5-prob-04",
+          "question": "ریشه‌های تابع f(x)=x²-۴x+۳ (مقادیری که f(x)=۰) را بیابید.",
+          "solution": "تجزیه: x²-۴x+۳=(x-۱)(x-۳)=۰ ⇒ x=۱ یا x=۳.",
+          "final_answer": "x=۱ یا x=۳",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c5-prob-05",
+          "question": "اگر f(x)=۲x-۱ و g(x)=x² باشد، (f∘g)(x) و (g∘f)(x) را بیابید.",
+          "solution": "(f∘g)(x)=f(g(x))=f(x²)=۲x²-۱. (g∘f)(x)=g(f(x))=g(۲x-۱)=(۲x-۱)²=۴x²-۴x+۱.",
+          "final_answer": "(f∘g)(x)=۲x²-۱ و (g∘f)(x)=۴x²-۴x+۱",
+          "difficulty": "hard"
+        },
+        {
+          "id": "g10rt-c5-prob-06",
+          "question": "دامنه و برد تابع f(x)=|x-۲| را بیابید.",
+          "solution": "قدر مطلق برای هر x تعریف‌شده است، پس دامنه همه اعداد حقیقی است. مقدار قدر مطلق همواره نامنفی است، پس برد y≥۰ است.",
+          "final_answer": "دامنه: همه اعداد حقیقی؛ برد: y≥۰",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c5-prob-07",
+          "question": "اگر نمودار یک تابع خطی f از نقاط (۱،۳) و (۳،۷) بگذرد، معادله تابع را بیابید.",
+          "solution": "شیب=(۷-۳)/(۳-۱)=۴/۲=۲. با استفاده از نقطه (۱،۳): y-۳=۲(x-۱) ⇒ y=۲x+۱. بررسی: f(۱)=۲+۱=۳ ✓",
+          "final_answer": "f(x)=۲x+۱",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c5-prob-08",
+          "question": "تابع f(x)=x²-۶x+۵ را با کامل کردن مربع به فرم استاندارد بنویسید و رأس آن را بیابید.",
+          "solution": "x²-۶x+۵=(x²-۶x+۹)-۹+۵=(x-۳)²-۴. رأس سهمی در نقطه (۳،-۴) است.",
+          "final_answer": "f(x)=(x-۳)²-۴ و رأس (۳،-۴)",
+          "difficulty": "hard"
+        },
+        {
+          "id": "g10rt-c5-prob-09",
+          "question": "اگر f(x)=۱/x برای x≠۰ باشد، f(f(x)) را ساده کنید.",
+          "solution": "f(f(x))=f(۱/x)=۱/(۱/x)=x.",
+          "final_answer": "f(f(x))=x",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c5-prob-10",
+          "question": "دامنه تابع f(x)=√(۴-x²) را بیابید.",
+          "solution": "باید ۴-x²≥۰ باشد، یعنی x²≤۴، که منجر به -۲≤x≤۲ می‌شود.",
+          "final_answer": "-۲≤x≤۲",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "chapter_number": 6,
+      "chapter_title": "شمارش، بدون شمردن (اصول شمارش)",
+      "mcq": [
+        {
+          "id": "g10rt-c6-mcq-01",
+          "question": "از میان ۵ کتاب متفاوت، به چند روش می‌توان ۲ کتاب انتخاب کرد (ترتیب مهم نیست)؟",
+          "options": [
+            "۸",
+            "۹",
+            "۱۰",
+            "۲۰"
+          ],
+          "correct_index": 2,
+          "explanation": "C(۵,۲)=۵!/(۲!۳!)=۱۰.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c6-mcq-02",
+          "question": "تعداد حالت‌های چیدن ۴ کتاب متفاوت در یک قفسه (ترتیب مهم است) کدام است؟",
+          "options": [
+            "۱۲",
+            "۱۶",
+            "۲۰",
+            "۲۴"
+          ],
+          "correct_index": 3,
+          "explanation": "۴!=۴×۳×۲×۱=۲۴.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g10rt-c6-mcq-03",
+          "question": "اگر یک کلاه از میان ۳ نوع و یک کفش از میان ۴ نوع انتخاب شود، تعداد حالت‌های ممکن کدام است؟",
+          "options": [
+            "۷",
+            "۱۰",
+            "۱۲",
+            "۱۴"
+          ],
+          "correct_index": 2,
+          "explanation": "طبق اصل ضرب: ۳×۴=۱۲.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g10rt-c6-mcq-04",
+          "question": "مقدار ۵! کدام است؟",
+          "options": [
+            "۲۰",
+            "۶۰",
+            "۱۲۰",
+            "۲۴۰"
+          ],
+          "correct_index": 2,
+          "explanation": "۵!=۵×۴×۳×۲×۱=۱۲۰.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g10rt-c6-mcq-05",
+          "question": "تعداد زیرمجموعه‌های ۲ عضوی یک مجموعه ۶ عضوی کدام است؟",
+          "options": [
+            "۱۲",
+            "۱۵",
+            "۱۸",
+            "۳۰"
+          ],
+          "correct_index": 1,
+          "explanation": "C(۶,۲)=۶!/(۲!۴!)=۱۵.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c6-mcq-06",
+          "question": "تعداد روش‌های نشاندن ۳ نفر در ۳ صندلی کدام است؟",
+          "options": [
+            "۳",
+            "۶",
+            "۹",
+            "۱۲"
+          ],
+          "correct_index": 1,
+          "explanation": "۳!=۳×۲×۱=۶.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g10rt-c6-mcq-07",
+          "question": "مقدار C(۷,۰) کدام است؟",
+          "options": [
+            "۰",
+            "۱",
+            "۷",
+            "۴۹"
+          ],
+          "correct_index": 1,
+          "explanation": "انتخاب صفر عضو از یک مجموعه همواره یک حالت دارد (مجموعه تهی): C(۷,۰)=۱.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g10rt-c6-mcq-08",
+          "question": "تعداد اعداد چهار رقمی متفاوت که می‌توان با ارقام ۱،۲،۳،۴ (بدون تکرار) ساخت کدام است؟",
+          "options": [
+            "۱۲",
+            "۱۶",
+            "۲۰",
+            "۲۴"
+          ],
+          "correct_index": 3,
+          "explanation": "۴!=۲۴ آرایش مختلف از ۴ رقم متفاوت.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c6-mcq-09",
+          "question": "مقدار P(۵,۲) (ترتیب ۲ عضو از ۵ عضو) کدام است؟",
+          "options": [
+            "۱۰",
+            "۱۵",
+            "۲۰",
+            "۲۵"
+          ],
+          "correct_index": 2,
+          "explanation": "P(۵,۲)=۵×۴=۲۰.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c6-mcq-10",
+          "question": "در پرتاب یک سکه و یک تاس، تعداد حالت‌های ممکن کدام است؟",
+          "options": [
+            "۶",
+            "۸",
+            "۱۰",
+            "۱۲"
+          ],
+          "correct_index": 3,
+          "explanation": "طبق اصل ضرب: ۲×۶=۱۲.",
+          "difficulty": "easy"
+        }
+      ],
+      "problems": [
+        {
+          "id": "g10rt-c6-prob-01",
+          "question": "از بین ۶ نفر، به چند روش می‌توان یک کمیته ۳ نفره (بدون در نظر گرفتن سمت) انتخاب کرد؟",
+          "solution": "چون ترتیب مهم نیست از ترکیب استفاده می‌کنیم: C(۶,۳)=۶!/(۳!۳!)=۲۰.",
+          "final_answer": "۲۰ روش",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c6-prob-02",
+          "question": "به چند روش می‌توان ۵ کتاب متفاوت را در یک ردیف قفسه چید؟",
+          "solution": "چون ترتیب مهم است: ۵!=۵×۴×۳×۲×۱=۱۲۰.",
+          "final_answer": "۱۲۰ روش",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g10rt-c6-prob-03",
+          "question": "از بین ۴ پسر و ۳ دختر، به چند روش می‌توان یک گروه ۲ نفره شامل یک پسر و یک دختر انتخاب کرد؟",
+          "solution": "طبق اصل ضرب، انتخاب پسر و انتخاب دختر مستقل‌اند: ۴×۳=۱۲.",
+          "final_answer": "۱۲ روش",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c6-prob-04",
+          "question": "تعداد اعداد سه رقمی که می‌توان با ارقام ۱ تا ۵ بدون تکرار ساخت، چند است؟",
+          "solution": "برای رقم صدگان ۵ انتخاب، برای رقم دهگان ۴ انتخاب باقی‌مانده، و برای رقم یکان ۳ انتخاب باقی‌مانده: ۵×۴×۳=۶۰.",
+          "final_answer": "۶۰ عدد",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c6-prob-05",
+          "question": "از ۱۰ دانش‌آموز، به چند روش می‌توان یک رئیس و یک نایب رئیس (دو نفر متفاوت با سمت‌های متفاوت) انتخاب کرد؟",
+          "solution": "چون ترتیب (سمت) مهم است از ترتیب استفاده می‌کنیم: P(۱۰,۲)=۱۰×۹=۹۰.",
+          "final_answer": "۹۰ روش",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c6-prob-06",
+          "question": "از ۵ کتاب ریاضی و ۴ کتاب فیزیک، به چند روش می‌توان ۳ کتاب ریاضی و ۲ کتاب فیزیک (هم‌زمان) انتخاب کرد؟",
+          "solution": "طبق اصل ضرب: C(۵,۳)×C(۴,۲)=۱۰×۶=۶۰.",
+          "final_answer": "۶۰ روش",
+          "difficulty": "hard"
+        },
+        {
+          "id": "g10rt-c6-prob-07",
+          "question": "به چند روش می‌توان حروف کلمه «علم» (۳ حرف متفاوت) را مرتب کرد؟",
+          "solution": "چون هر سه حرف متفاوت‌اند: ۳!=۶.",
+          "final_answer": "۶ روش",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g10rt-c6-prob-08",
+          "question": "در یک جمع ۸ نفره، اگر هر دو نفر یک‌بار با هم دست بدهند، تعداد کل دست‌دادن‌ها چند است؟",
+          "solution": "هر دست‌دادن یک انتخاب ۲ نفره بدون ترتیب است: C(۸,۲)=۲۸.",
+          "final_answer": "۲۸ دست‌دادن",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c6-prob-09",
+          "question": "تعداد زیرمجموعه‌های ناتهی یک مجموعه ۴ عضوی چند است؟",
+          "solution": "تعداد کل زیرمجموعه‌ها ۲⁴=۱۶ است که با کم کردن مجموعه تهی: ۱۶-۱=۱۵.",
+          "final_answer": "۱۵",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c6-prob-10",
+          "question": "یک منو شامل ۳ نوع غذای اصلی، ۲ نوع نوشیدنی و ۴ نوع دسر است. تعداد حالت‌های انتخاب یک وعده کامل (یک غذا، یک نوشیدنی، یک دسر) چند است؟",
+          "solution": "طبق اصل ضرب: ۳×۲×۴=۲۴.",
+          "final_answer": "۲۴ حالت",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "chapter_number": 7,
+      "chapter_title": "آمار و احتمال",
+      "mcq": [
+        {
+          "id": "g10rt-c7-mcq-01",
+          "question": "میانگین اعداد ۴،۸،۶،۱۰،۲ کدام است؟",
+          "options": [
+            "۵",
+            "۶",
+            "۷",
+            "۸"
+          ],
+          "correct_index": 1,
+          "explanation": "مجموع=۴+۸+۶+۱۰+۲=۳۰؛ میانگین=۳۰/۵=۶.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g10rt-c7-mcq-02",
+          "question": "میانه اعداد ۳،۷،۹،۲،۵ کدام است؟",
+          "options": [
+            "۳",
+            "۵",
+            "۷",
+            "۹"
+          ],
+          "correct_index": 1,
+          "explanation": "پس از مرتب‌سازی: ۲،۳،۵،۷،۹. عدد وسط ۵ است.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g10rt-c7-mcq-03",
+          "question": "احتمال آمدن عدد زوج در پرتاب یک تاس کدام است؟",
+          "options": [
+            "۱/۶",
+            "۱/۳",
+            "۱/۲",
+            "۲/۳"
+          ],
+          "correct_index": 2,
+          "explanation": "اعداد زوج تاس: ۲،۴،۶ (۳ حالت از ۶): ۳/۶=۱/۲.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g10rt-c7-mcq-04",
+          "question": "احتمال آمدن شیر در پرتاب یک سکه کدام است؟",
+          "options": [
+            "۱/۴",
+            "۱/۳",
+            "۱/۲",
+            "۱"
+          ],
+          "correct_index": 2,
+          "explanation": "سکه دو روی مساوی‌الاحتمال دارد: ۱/۲.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g10rt-c7-mcq-05",
+          "question": "نما (مد) داده‌های ۲،۳،۳،۵،۷،۳،۸ کدام است؟",
+          "options": [
+            "۲",
+            "۳",
+            "۵",
+            "۷"
+          ],
+          "correct_index": 1,
+          "explanation": "عدد ۳ سه بار تکرار شده که از همه بیشتر است.",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g10rt-c7-mcq-06",
+          "question": "احتمال انتخاب یک کارت آس از یک دسته ۵۲ کارتی کدام است؟",
+          "options": [
+            "۱/۱۳",
+            "۱/۲۶",
+            "۱/۴",
+            "۴/۱۳"
+          ],
+          "correct_index": 0,
+          "explanation": "۴ آس از ۵۲ کارت: ۴/۵۲=۱/۱۳.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c7-mcq-07",
+          "question": "دامنه (برد آماری) داده‌های ۴،۹،۲،۱۵،۷ کدام است؟",
+          "options": [
+            "۷",
+            "۱۱",
+            "۱۳",
+            "۱۵"
+          ],
+          "correct_index": 2,
+          "explanation": "دامنه=بیشینه-کمینه=۱۵-۲=۱۳.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c7-mcq-08",
+          "question": "اگر دو پیشامد متنافی احتمالات ۰/۳ و ۰/۴ داشته باشند، احتمال وقوع حداقل یکی از آن‌ها کدام است؟",
+          "options": [
+            "۰/۱۲",
+            "۰/۴",
+            "۰/۷",
+            "۱"
+          ],
+          "correct_index": 2,
+          "explanation": "برای پیشامدهای متنافی، احتمال اجتماع برابر مجموع احتمالات است: ۰/۳+۰/۴=۰/۷.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c7-mcq-09",
+          "question": "در پرتاب دو تاس، احتمال اینکه مجموع دو عدد برابر ۷ شود کدام است؟",
+          "options": [
+            "۱/۱۲",
+            "۱/۹",
+            "۱/۶",
+            "۱/۳"
+          ],
+          "correct_index": 2,
+          "explanation": "حالت‌های مطلوب: (۱،۶)(۲،۵)(۳،۴)(۴،۳)(۵،۲)(۶،۱)=۶ حالت از ۳۶: ۶/۳۶=۱/۶.",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c7-mcq-10",
+          "question": "واریانس چه ویژگی از داده‌ها را نشان می‌دهد؟",
+          "options": [
+            "میانگین داده‌ها",
+            "پراکندگی داده‌ها حول میانگین",
+            "نمای داده‌ها",
+            "میانه داده‌ها"
+          ],
+          "correct_index": 1,
+          "explanation": "واریانس معیاری برای سنجش پراکندگی داده‌ها حول میانگین است.",
+          "difficulty": "medium"
+        }
+      ],
+      "problems": [
+        {
+          "id": "g10rt-c7-prob-01",
+          "question": "میانگین، میانه و نمای داده‌های ۵،۷،۷،۹،۱۲،۷،۱۰ را بیابید.",
+          "solution": "مرتب‌شده: ۵،۷،۷،۷،۹،۱۰،۱۲ (۷ داده). میانگین=(۵+۷+۷+۹+۱۲+۷+۱۰)/۷=۵۷/۷≈۸/۱۴. میانه (چهارمین داده)=۷. نما (پرتکرارترین)=۷.",
+          "final_answer": "میانگین≈۸/۱۴، میانه=۷، نما=۷",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c7-prob-02",
+          "question": "جعبه‌ای شامل ۴ توپ قرمز و ۶ توپ آبی است. اگر یک توپ تصادفی برداریم، احتمال قرمز بودن آن چقدر است؟",
+          "solution": "تعداد کل توپ‌ها=۱۰، تعداد توپ قرمز=۴. احتمال=۴/۱۰=۲/۵.",
+          "final_answer": "۲/۵",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g10rt-c7-prob-03",
+          "question": "در پرتاب دو تاس، احتمال اینکه حاصل‌ضرب دو عدد زوج شود چقدر است؟",
+          "solution": "مکمل این پیشامد زمانی است که حاصل‌ضرب فرد باشد، یعنی هر دو عدد فرد باشند (۱،۳،۵): ۳×۳=۹ حالت از ۳۶. پس احتمال فرد بودن حاصل‌ضرب=۹/۳۶=۱/۴ و احتمال زوج بودن=۱-۱/۴=۳/۴.",
+          "final_answer": "۳/۴",
+          "difficulty": "hard"
+        },
+        {
+          "id": "g10rt-c7-prob-04",
+          "question": "واریانس داده‌های ۲،۴،۶،۸،۱۰ را محاسبه کنید.",
+          "solution": "میانگین=(۲+۴+۶+۸+۱۰)/۵=۶. انحراف از میانگین: -۴،-۲،۰،۲،۴. مربعات: ۱۶،۴،۰،۴،۱۶ که مجموع آن‌ها ۴۰ است. واریانس=۴۰/۵=۸.",
+          "final_answer": "واریانس=۸",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c7-prob-05",
+          "question": "از یک کلاس ۳۰ نفره، ۱۸ نفر دختر هستند. اگر یک نفر تصادفی انتخاب شود، احتمال پسر بودن او چقدر است؟",
+          "solution": "تعداد پسران=۳۰-۱۸=۱۲. احتمال=۱۲/۳۰=۲/۵.",
+          "final_answer": "۲/۵",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g10rt-c7-prob-06",
+          "question": "نمرات ۵ دانش‌آموز عبارت‌اند از ۱۲،۱۵،۱۲،۱۸،۱۳. میانگین و انحراف معیار این داده‌ها را محاسبه کنید.",
+          "solution": "میانگین=(۱۲+۱۵+۱۲+۱۸+۱۳)/۵=۷۰/۵=۱۴. انحراف از میانگین: -۲،۱،-۲،۴،-۱. مربعات: ۴،۱،۴،۱۶،۱ که مجموع آن‌ها ۲۶ است. واریانس=۲۶/۵=۵/۲. انحراف معیار=√(۵/۲)≈۲/۲۸.",
+          "final_answer": "میانگین=۱۴، واریانس=۵/۲، انحراف معیار≈۲/۲۸",
+          "difficulty": "hard"
+        },
+        {
+          "id": "g10rt-c7-prob-07",
+          "question": "کیسه‌ای شامل ۳ گوی سفید و ۵ گوی سیاه است. دو گوی به‌طور تصادفی و بدون جایگذاری برداشته می‌شود. احتمال اینکه هر دو سفید باشند چقدر است؟",
+          "solution": "احتمال سفید بودن گوی اول=۳/۸. پس از برداشتن یک گوی سفید، احتمال سفید بودن گوی دوم=۲/۷. احتمال هر دو سفید=(۳/۸)×(۲/۷)=۶/۵۶=۳/۲۸.",
+          "final_answer": "۳/۲۸",
+          "difficulty": "hard"
+        },
+        {
+          "id": "g10rt-c7-prob-08",
+          "question": "احتمال برنده شدن تیم A در یک بازی ۰/۶ است. احتمال برنده نشدن تیم A (باخت یا تساوی) چقدر است؟",
+          "solution": "پیشامد مکمل بردن است، پس احتمال=۱-۰/۶=۰/۴.",
+          "final_answer": "۰/۴",
+          "difficulty": "easy"
+        },
+        {
+          "id": "g10rt-c7-prob-09",
+          "question": "میانگین نمرات ۱۰ دانش‌آموز ۱۵ است. اگر دانش‌آموز جدیدی با نمره ۲۵ به گروه اضافه شود، میانگین جدید (برای ۱۱ نفر) چقدر می‌شود؟",
+          "solution": "مجموع نمرات ۱۰ نفر اول=۱۰×۱۵=۱۵۰. مجموع جدید=۱۵۰+۲۵=۱۷۵. میانگین جدید=۱۷۵/۱۱≈۱۵/۹۱.",
+          "final_answer": "≈۱۵/۹۱",
+          "difficulty": "medium"
+        },
+        {
+          "id": "g10rt-c7-prob-10",
+          "question": "یک تاس منصف دوبار پرتاب می‌شود. احتمال اینکه مجموع دو عدد حداقل ۱۰ باشد چقدر است؟",
+          "solution": "حالت‌های مطلوب: (۴،۶)(۶،۴)(۵،۵)(۵،۶)(۶،۵)(۶،۶)=۶ حالت از ۳۶ حالت ممکن. احتمال=۶/۳۶=۱/۶.",
+          "final_answer": "۱/۶",
+          "difficulty": "medium"
+        }
+      ]
+    }
+  ]
+}

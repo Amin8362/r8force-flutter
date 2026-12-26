@@ -39,7 +39,7 @@ class _GameMapScreenState extends State<GameMapScreen> {
       return Scaffold(backgroundColor: palette.bg, body: const Center(child: CircularProgressIndicator()));
     }
     final totalStars = progress!.totalStars;
-    final maxStars = BankRepository.totalStages * 3;
+    const maxStars = BankRepository.totalStages * 3;
 
     return Scaffold(
       backgroundColor: const Color(0xFF0E3B2E),
